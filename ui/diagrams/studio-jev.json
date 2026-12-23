@@ -1,0 +1,2406 @@
+{
+  "id": "studio",
+  "title": "Realtime Designer",
+  "emoji": "🎙️",
+  "captured": "2026-09-24 04:50",
+  "source": "studio",
+  "types": {
+    "choice": 59,
+    "score": 4,
+    "noul": 26
+  },
+  "n_questions": 89,
+  "calls": [
+    {
+      "label": "🧠 Understanding",
+      "n_questions": 10,
+      "latency_ms": 1465,
+      "cost": 0.000136794,
+      "cached": false,
+      "types": {
+        "choice": 7,
+        "score": 3,
+        "noul": 0
+      },
+      "model": "typesafe/jev-1.13-20260917",
+      "state": {
+        "person_speech": "I have a handmade burger shop in Jakarta called Brasa Burger, the vibe is very rock and roll, with loud music and a lot of attitude. We deliver through WhatsApp and I want to show the menu with prices.",
+        "context": "Live voice transcript (may be incomplete and unscored) of a person describing their own business. Based on it we will create a website, visual identity, Instagram carousels, email marketing (template and signature) and display ads. If you change your mind or correct something in the middle of your speech, the last thing said wins."
+      },
+      "questions": {
+        "segment": {
+          "type": "choice",
+          "instructions": "What segment of business is the person describing?",
+          "criteria": {
+            "burger_shop": "Hamburger joint or snack bar: handmade burgers, smash burgers, snacks",
+            "pizzeria": "Pizzeria: wood-fired pizza, pizza slices or pizza delivery",
+            "fried_chicken": "Fried chicken or rice-bowl restaurant: crispy chicken, ayam goreng, ayam geprek, chicken rice bowls with sambal",
+            "restaurant": "Restaurant or bistro: lunch, dinner, home cooking or self-service cuisine",
+            "coffee_shop": "Coffee shop or bakery: specialty coffee, bread, brunch, afternoon snack",
+            "confectionery": "Confectionery or sweets: cakes, sweets, brigadeiro, party orders",
+            "healthy_food": "Healthy food: fitness lunches, vegan, low carb, acai, natural juices",
+            "bar": "Bar, pub or brewery: coffee, drinks, snacks, happy hour, live music",
+            "events": "Events and parties: buffet, decoration, weddings, children's parties, ceremonies",
+            "lodging": "Hostel, hotel, inn or holiday home; sightseeing and tours",
+            "photography": "Photographer or videomaker: photo shoots, weddings, events, filming",
+            "fashion": "Clothing, fashion, footwear or accessories shop; boutique or online store",
+            "aesthetic_clinic": "Aesthetic clinic: facial and body treatments, harmonization, laser",
+            "beauty_salon": "Beauty salon: hair, coloring, blowout, nails, makeup, eyebrows",
+            "barbershop": "Barbershop: men's cut, beard, razor, male grooming",
+            "dentistry": "Dentist or dental clinic: whitening, implants, braces",
+            "health_clinic": "Medical clinic or physical therapy: consultations, examinations, rehabilitation",
+            "psychology": "Psychologist or therapist: therapy, mental health, online care",
+            "nutrition": "Nutritionist: diet, weight loss, food re-education",
+            "gym": "Gym, CrossFit, personal trainer, functional training or martial arts",
+            "wellness": "Yoga, pilates, meditation, massage or spa: wellness and relaxation",
+            "pet_shop": "Pet shop or veterinary practice: pet grooming, pet food, dog and cat care",
+            "consulting": "Business consultancy (B2B): management, processes, sales, strategy",
+            "accounting": "Accounting: tax, company registration, payroll",
+            "law": "Lawyer or law firm: labor, family, business",
+            "marketing": "Digital marketing agency, social media, design, paid traffic",
+            "technology": "Technology: software, applications, systems, SaaS, IT support",
+            "language_school": "Language school: English or Spanish for children, teenagers and adults",
+            "courses": "Courses, mentoring or info products; tutoring and test prep",
+            "real_estate": "Real estate agency or broker: buying, selling and renting property",
+            "architecture": "Interior architecture and design: house and space projects",
+            "renovation": "Construction and renovation: masonry, painting, electrical, plumbing, carpentry",
+            "auto_repair": "Mechanical workshop, auto center, muffler shop or automotive detailing",
+            "other": "Another type of business that does not fit any option above"
+          }
+        },
+        "personality": {
+          "type": "choice",
+          "instructions": "What brand personality matches the way the person described the business and the style they asked for?",
+          "criteria": {
+            "rebel": "Rebel and bold: attitude, rock, irreverent, no fuss",
+            "sophisticated": "Sophisticated and elegant: premium, refined, exquisite, discreet",
+            "welcoming": "Cozy and familiar: warm, neighborhood, close and caring",
+            "fun": "Fun and cheerful: humorous, colorful, light and young",
+            "natural": "Natural and conscious: healthy, organic, sustainable, calm",
+            "specialist": "Specialist and reliable: technical, serious, precise, professional",
+            "modern": "Modern and minimalist: clean, contemporary, digital, direct",
+            "traditional": "Traditional and artisanal: classic, with history, handmade",
+            "energetic": "Energetic and motivating: intense, sporty, challenging",
+            "delicate": "Delicate and romantic: soft, affectionate, sensitive",
+            "playful": "Playful and childlike: cute, creative, made for children"
+          }
+        },
+        "audience": {
+          "type": "choice",
+          "instructions": "What's the main audience in this business?",
+          "criteria": {
+            "young": "Young people and university students aged 18 to 30",
+            "families": "Families with children",
+            "couples": "Couples: date nights, special occasions",
+            "women": "Adult women taking care of themselves",
+            "men": "Adult men",
+            "companies": "Companies, managers and business owners (B2B)",
+            "children": "Children and the parents who decide for them",
+            "pet_owners": "Dog and cat owners",
+            "high_income": "High-income and demanding customers",
+            "fifty_plus": "Mature people, 50+ and seniors",
+            "general": "General public of the neighborhood, of all ages"
+          }
+        },
+        "objective": {
+          "type": "choice",
+          "instructions": "What is the main objective of the website and the social networks of this business?",
+          "criteria": {
+            "sell_online": "Sell online: online shop, e-commerce",
+            "delivery": "Receive delivery orders from WhatsApp or an app",
+            "booking": "Make people book, consult or schedule",
+            "quotes": "Receive quote requests",
+            "leads": "Capture interested contacts to sell later",
+            "store_visits": "Lead people to visit the store or physical space",
+            "followers": "Gain followers and become known on social networks"
+          }
+        },
+        "channel": {
+          "type": "choice",
+          "instructions": "Which channel does this business sell or serve customers through the most?",
+          "criteria": {
+            "whatsapp": "WhatsApp",
+            "instagram": "Instagram and social networks",
+            "site": "Website or online store",
+            "apps": "Delivery applications",
+            "phone": "Phone",
+            "in_person": "In person: counter, shop, office or studio",
+            "linkedin": "LinkedIn or email, company contact"
+          }
+        },
+        "price": {
+          "type": "score",
+          "instructions": "What is the perceived price range of this business?",
+          "criteria": [
+            "Popular: low price, promotions, the cheapest in the area",
+            "Accessible: good value for money",
+            "Medium: fair price for good quality",
+            "High: premium, above average",
+            "Luxury: exclusive, high-end, tailored"
+          ]
+        },
+        "maturity": {
+          "type": "score",
+          "instructions": "How long has this business been around?",
+          "criteria": [
+            "Opening soon or just starting now",
+            "Opened recently, less than a year ago",
+            "A few years in the market",
+            "Consolidated with many loyal customers",
+            "Traditional, with decades of history"
+          ]
+        },
+        "difference": {
+          "type": "choice",
+          "instructions": "What difference should this business highlight first, based on what the person said?",
+          "criteria": {
+            "quality": "Product or service quality: ingredients, materials, craftsmanship",
+            "speed": "Speed: fast delivery or agile service",
+            "price": "Fair price, promotions, value for money",
+            "experience": "Experience: atmosphere, vibe, memorable experience",
+            "exclusivity": "Exclusivity: sophistication, something unique and original",
+            "convenience": "Convenience: easy to order, buy or book",
+            "trust": "Trust: credibility, reviews, proven experience",
+            "results": "Results: the transformation or benefit a person feels",
+            "community": "Community: close relationship, partnership, neighborhood"
+          }
+        },
+        "offer": {
+          "type": "choice",
+          "instructions": "What welcome offer makes sense for this business (valid for website, carousels, email and ads)?",
+          "criteria": {
+            "coupon10": "10% discount on first purchase",
+            "free_delivery": "Free delivery on first order",
+            "free_assessment": "First evaluation or free consultation",
+            "free_class": "Free trial class",
+            "free_diagnosis": "30-minute free diagnosis or consultation",
+            "treat": "Treat or gift on first visit",
+            "package": "Discount when booking a package or multiple months",
+            "dessert": "Dessert or drink on the house",
+            "none": "No offer, just good service"
+          }
+        },
+        "emojis": {
+          "type": "score",
+          "instructions": "How many emojis should the brand of this business use in captions, emails and ads?",
+          "criteria": [
+            "No emojis: sober and formal",
+            "Few emojis, just one or two",
+            "Moderate emojis",
+            "Lots of emojis, very relaxed"
+          ]
+        }
+      },
+      "answers": {
+        "segment": {
+          "type": "choice",
+          "choice": "burger_shop",
+          "probabilities": {
+            "beauty_salon": 0,
+            "burger_shop": 1,
+            "technology": 0,
+            "healthy_food": 0,
+            "pizzeria": 0,
+            "coffee_shop": 0,
+            "architecture": 0,
+            "marketing": 0,
+            "accounting": 0,
+            "bar": 0,
+            "lodging": 0,
+            "courses": 0,
+            "consulting": 0,
+            "real_estate": 0,
+            "auto_repair": 0,
+            "aesthetic_clinic": 0,
+            "nutrition": 0,
+            "barbershop": 0,
+            "other": 0,
+            "events": 0,
+            "fashion": 0,
+            "pet_shop": 0,
+            "wellness": 0,
+            "confectionery": 0,
+            "health_clinic": 0,
+            "language_school": 0,
+            "renovation": 0,
+            "restaurant": 0,
+            "law": 0,
+            "dentistry": 0,
+            "photography": 0,
+            "psychology": 0,
+            "gym": 0
+          },
+          "confidence": 1
+        },
+        "personality": {
+          "type": "choice",
+          "choice": "rebel",
+          "probabilities": {
+            "fun": 0,
+            "modern": 0,
+            "welcoming": 0,
+            "playful": 0,
+            "energetic": 0,
+            "rebel": 1,
+            "natural": 0,
+            "delicate": 0,
+            "specialist": 0,
+            "sophisticated": 0,
+            "traditional": 0
+          },
+          "confidence": 1
+        },
+        "audience": {
+          "type": "choice",
+          "choice": "young",
+          "probabilities": {
+            "pet_owners": 0,
+            "children": 0,
+            "fifty_plus": 0,
+            "young": 0.95,
+            "women": 0,
+            "men": 0.05,
+            "general": 0,
+            "high_income": 0,
+            "companies": 0,
+            "couples": 0,
+            "families": 0
+          },
+          "confidence": 0.94
+        },
+        "objective": {
+          "type": "choice",
+          "choice": "delivery",
+          "probabilities": {
+            "quotes": 0,
+            "store_visits": 0,
+            "followers": 0,
+            "sell_online": 0,
+            "delivery": 1,
+            "booking": 0,
+            "leads": 0
+          },
+          "confidence": 1
+        },
+        "channel": {
+          "type": "choice",
+          "choice": "whatsapp",
+          "probabilities": {
+            "instagram": 0,
+            "linkedin": 0,
+            "whatsapp": 1,
+            "in_person": 0,
+            "phone": 0,
+            "site": 0,
+            "apps": 0
+          },
+          "confidence": 1
+        },
+        "price": {
+          "type": "score",
+          "score": 2.11,
+          "legend": {
+            "0": "Popular: low price, promotions, the cheapest in the area",
+            "1": "Accessible: good value for money",
+            "2": "Medium: fair price for good quality",
+            "3": "High: premium, above average",
+            "4": "Luxury: exclusive, high-end, tailored"
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.06,
+            "2": 0.77,
+            "3": 0.17,
+            "4": 0
+          },
+          "confidence": 0.8
+        },
+        "maturity": {
+          "type": "score",
+          "score": 1.52,
+          "legend": {
+            "0": "Opening soon or just starting now",
+            "1": "Opened recently, less than a year ago",
+            "2": "A few years in the market",
+            "3": "Consolidated with many loyal customers",
+            "4": "Traditional, with decades of history"
+          },
+          "probabilities": {
+            "0": 0.12,
+            "1": 0.25,
+            "2": 0.62,
+            "3": 0.01,
+            "4": 0
+          },
+          "confidence": 0.58
+        },
+        "difference": {
+          "type": "choice",
+          "choice": "experience",
+          "probabilities": {
+            "speed": 0,
+            "convenience": 0,
+            "results": 0,
+            "exclusivity": 0,
+            "quality": 0.09,
+            "community": 0,
+            "experience": 0.91,
+            "price": 0,
+            "trust": 0
+          },
+          "confidence": 0.89
+        },
+        "offer": {
+          "type": "choice",
+          "choice": "coupon10",
+          "probabilities": {
+            "dessert": 0.01,
+            "free_assessment": 0,
+            "package": 0,
+            "free_delivery": 0.16,
+            "free_class": 0,
+            "coupon10": 0.81,
+            "treat": 0.01,
+            "free_diagnosis": 0,
+            "none": 0.01
+          },
+          "confidence": 0.78
+        },
+        "emojis": {
+          "type": "score",
+          "score": 2.62,
+          "legend": {
+            "0": "No emojis: sober and formal",
+            "1": "Few emojis, just one or two",
+            "2": "Moderate emojis",
+            "3": "Lots of emojis, very relaxed"
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.08,
+            "2": 0.21,
+            "3": 0.71
+          },
+          "confidence": 0.62
+        }
+      }
+    },
+    {
+      "label": "🌐 Site",
+      "n_questions": 28,
+      "latency_ms": 2124,
+      "cost": 0.000143514,
+      "cached": false,
+      "types": {
+        "choice": 7,
+        "score": 1,
+        "noul": 20
+      },
+      "model": "typesafe/jev-1.13-20260917",
+      "state": {
+        "person_speech": "I have a handmade burger shop in Jakarta called Brasa Burger, the vibe is very rock and roll, with loud music and a lot of attitude. We deliver through WhatsApp and I want to show the menu with prices.",
+        "context": "Live voice transcript (may be incomplete and unscored) of a person describing their own business. Based on it we will create a website, visual identity, Instagram carousels, email marketing (template and signature) and display ads. If you change your mind or correct something in the middle of your speech, the last thing said wins."
+      },
+      "questions": {
+        "hero": {
+          "type": "choice",
+          "instructions": "Which top layout (hero) of the landing page matches this business and the style the person asked for?",
+          "criteria": {
+            "split": "Text on the left and a large illustration on the right: classic, bold, shows the product",
+            "central": "Huge headline centered on a strong color background: impact, attitude, promotion",
+            "cinema": "Dark full screen with dramatic art and text on top: nighttime, rock, striking",
+            "editorial": "Magazine style: large serif title, very airy, fine lines: elegant and premium",
+            "cards": "Title with floating standout cards (note, deadline, price): dynamic and modern",
+            "minimal": "Minimalist: lots of empty space, short title and one button: clean, technical, serious",
+            "playful": "Colorful shapes, bubbles and stickers, round corners: cheerful, childlike, fun",
+            "form": "Title on the left and contact form on the right: B2B, quotes, lead capture",
+            "mosaic": "Colorful mosaic of blocks with products and stamps: showcase, shop, visual menu"
+          }
+        },
+        "title": {
+          "type": "choice",
+          "instructions": "Which main title of the site matches the tone and personality of this business?",
+          "criteria": {
+            "chicken": "“We do chicken right.” — Bold, spicy fried chicken with a loud street-food attitude",
+            "attitude": "“All flavor. All attitude.” — Bold, irreverent, rock, no fuss",
+            "volume": "“Turn it up. Dinner’s here.” — Loud and festive, rock, night, energy",
+            "rules": "“Breaking rules from day one.” — Rebel and disruptive, young",
+            "details": "“The details make all the difference.” — Elegant, premium, refined",
+            "memorable": "“An experience made to be remembered.” — Sophisticated, special occasions, couples",
+            "rare": "“For those who appreciate what is rare.” — Luxury, exclusivity, high-end",
+            "home": "“Made with love, like at home.” — Homey, homemade, family",
+            "neighborhood": "“The favorite corner of the neighborhood.” — Neighborhood, nearby, community",
+            "care": "“Real care, the way you deserve.” — Attentive and human: health, beauty, services",
+            "happy": "“Made to make your day happier.” — Fun, cheerful, light",
+            "smile": "“So cute it makes you smile.” — Cute and colorful: candy, pets, children",
+            "nature": "“The way nature made it.” — Natural, organic, healthy",
+            "lightness": "“Lighter for your day to day.” — Well-being, calm, balance",
+            "trust": "“Results you can trust.” — Technical, serious, reliable, expert",
+            "experts": "“Experts on what really matters.” — Authority and experience: B2B, health, services",
+            "solution": "“The right solution, no complications.” — Direct and practical: services and businesses",
+            "simple": "“Simple, quick, your way.” — Modern, practical, digital",
+            "future": "“The future of your business begins now.” — Innovation, technology, business growth",
+            "tradition": "“Tradition that runs through generations.” — Traditional, classic, with history",
+            "handmade": "“Handmade, the right way.” — Handmade craftsmanship, care",
+            "level": "“Your next level starts here.” — Motivating, sports, overcoming",
+            "energy": "“More energy for what matters.” — Energy, vitality, drive",
+            "delicacy": "“Delicacy in every detail.” — Delicate, romantic, affectionate",
+            "version": "“Your best version, every day.” — Self-esteem, beauty, personal transformation",
+            "play": "“Learning is more fun when you play.” — Childlike and educational, playful",
+            "adventures": "“Great adventures for small explorers.” — Childlike, creative, adventure",
+            "transformation": "“The transformation you were looking for.” — Visible results, before and after",
+            "time": "“Make time for what really matters.” — Convenience, saving time",
+            "craving": "“Hungry? We've got you.” — Desire and impulse: food, delivery, shopping",
+            "longing": "“The taste you've been missing.” — Memorable food, comforting gastronomy"
+          }
+        },
+        "cta": {
+          "type": "choice",
+          "instructions": "What should the main button (call to action) of the website of this business be?",
+          "criteria": {
+            "order_whatsapp": "“Order on WhatsApp” — Direct order by WhatsApp",
+            "order_delivery": "“Order delivery” — Delivery or app order",
+            "buy_now": "“Buy now” — Immediate purchase in an online store",
+            "schedule": "“Book now” — Book an appointment or service",
+            "free_assessment": "“Book a free assessment” — First consultation or free evaluation",
+            "request_quote": "“Request a quote” — Quote request: services, works, projects",
+            "talk_to_expert": "“Talk to an expert” — Consultant conversation: complex companies and services",
+            "book_table": "“Book a table” — Restaurant or bar table reservation",
+            "trial_class": "“Book a trial class” — Free trial class: schools, gyms, studios",
+            "directions": "“Get directions” — Visit to the store or physical space",
+            "follow": "“Follow on Instagram” — Follow the brand on social networks",
+            "download": "“Download free guide” — Free material in exchange for contact",
+            "view_menu": "“View the menu” — See the full menu or catalog"
+          }
+        },
+        "illustration": {
+          "type": "choice",
+          "instructions": "What style of illustration matches the brand and mood described?",
+          "criteria": {
+            "flat": "Colorful flat illustration, simple and solid shapes",
+            "line_art": "Fine and elegant line art, minimalist and sophisticated",
+            "glass": "Gradients, glow and frosted glass: technological and modern",
+            "geometric": "Geometric blocks of color, Bauhaus style: striking and organized",
+            "retro": "Retro: sunbeams, vintage halftone dots and stamps, rock and nostalgia",
+            "organic": "Organic: leaves, soft curves and blobs, natural and calm",
+            "stickers": "Fun stickers and doodles spread around: playful and young"
+          }
+        },
+        "density": {
+          "type": "score",
+          "instructions": "How much information should the website of this business show?",
+          "criteria": [
+            "Very airy, very little information, minimalist",
+            "Airy, only the essentials",
+            "Balanced",
+            "Lots of information and sections",
+            "Dense, full of offers and details, retail style"
+          ]
+        },
+        "button": {
+          "type": "choice",
+          "instructions": "What button style matches the brand?",
+          "criteria": {
+            "pill": "Fully rounded pill: friendly and modern",
+            "soft": "Lightly rounded corners: professional and neutral",
+            "straight": "Straight corners: serious, editorial, sophisticated",
+            "outline": "Just the outline, discreet and elegant",
+            "shadow_block": "Block with a hard offset shadow: retro, brutalist, bold",
+            "gradient": "Bright gradient: technological and flashy"
+          }
+        },
+        "corners": {
+          "type": "choice",
+          "instructions": "How rounded should the cards and blocks of the site be?",
+          "criteria": {
+            "sharp": "Sharp corners, square blocks: serious, editorial, architectural",
+            "soft": "Lightly rounded corners: balanced and professional",
+            "round": "Well-rounded corners: friendly, cute, fun"
+          }
+        },
+        "texture": {
+          "type": "choice",
+          "instructions": "What background texture matches the brand?",
+          "criteria": {
+            "none": "Smooth background, clean",
+            "grain": "Paper or film grain: handmade, vintage, authorial",
+            "dots": "Subtle dot grid: modern, graphic",
+            "lines": "Fine grid lines: technical, architectural, organized"
+          }
+        },
+        "section_menu": {
+          "type": "noul",
+          "instructions": "Should the business website include a menu or catalog of products with prices (food, shop, products)?"
+        },
+        "section_services": {
+          "type": "noul",
+          "instructions": "Should the business website include a list of services or treatments offered?"
+        },
+        "section_plans": {
+          "type": "noul",
+          "instructions": "Should the business website include plans, packages or monthly rates side by side?"
+        },
+        "section_how_it_works": {
+          "type": "noul",
+          "instructions": "Should the business website include step by step of how the service works, in 3 steps?"
+        },
+        "section_booking": {
+          "type": "noul",
+          "instructions": "Should the business website include an online booking section with available times?"
+        },
+        "section_delivery": {
+          "type": "noul",
+          "instructions": "Should the business website include a delivery section: delivery area, time and ways to order?"
+        },
+        "section_testimonials": {
+          "type": "noul",
+          "instructions": "Should the business website include customer testimonials?"
+        },
+        "section_before_after": {
+          "type": "noul",
+          "instructions": "Should the business website include a visible before and after transformation (aesthetics, hair, makeover, car)?"
+        },
+        "section_team": {
+          "type": "noul",
+          "instructions": "Should the business website include the team or professionals introduction?"
+        },
+        "section_about": {
+          "type": "noul",
+          "instructions": "Should the business website include the story of the brand / about us?"
+        },
+        "section_gallery": {
+          "type": "noul",
+          "instructions": "Should the business website include a photo gallery of the space, products or finished work?"
+        },
+        "section_numbers": {
+          "type": "noul",
+          "instructions": "Should the business website include numbers and achievements (customers served, years, rating)?"
+        },
+        "section_client_logos": {
+          "type": "noul",
+          "instructions": "Should the business website include logos of client companies (B2B social proof)?"
+        },
+        "section_faq": {
+          "type": "noul",
+          "instructions": "Should the business website include frequently asked questions?"
+        },
+        "section_location": {
+          "type": "noul",
+          "instructions": "Should the business website include address, map and opening hours of a physical location?"
+        },
+        "section_lead_capture": {
+          "type": "noul",
+          "instructions": "Should the business website include a form to leave contact details in exchange for a coupon or free guide?"
+        },
+        "seal_rating": {
+          "type": "noul",
+          "instructions": "Should the top of the site of this business highlight the customer rating (stars)?"
+        },
+        "seal_speed": {
+          "type": "noul",
+          "instructions": "Should the top of the site of this business highlight speed: delivery time or service time?"
+        },
+        "seal_heritage": {
+          "type": "noul",
+          "instructions": "Should the top of the site of this business highlight how long the business has been around (“since…”)?"
+        },
+        "seal_guarantee": {
+          "type": "noul",
+          "instructions": "Should the top of the site of this business highlight a security guarantee or seal?"
+        }
+      },
+      "answers": {
+        "hero": {
+          "type": "choice",
+          "choice": "cinema",
+          "probabilities": {
+            "cards": 0,
+            "playful": 0,
+            "central": 0.02,
+            "cinema": 0.98,
+            "minimal": 0,
+            "mosaic": 0,
+            "form": 0,
+            "split": 0,
+            "editorial": 0
+          },
+          "confidence": 0.98
+        },
+        "title": {
+          "type": "choice",
+          "choice": "attitude",
+          "probabilities": {
+            "nature": 0,
+            "future": 0,
+            "happy": 0,
+            "attitude": 0.97,
+            "experts": 0,
+            "transformation": 0,
+            "simple": 0,
+            "details": 0,
+            "time": 0,
+            "rules": 0,
+            "tradition": 0,
+            "trust": 0,
+            "handmade": 0.01,
+            "adventures": 0,
+            "care": 0,
+            "longing": 0,
+            "lightness": 0,
+            "solution": 0,
+            "rare": 0,
+            "level": 0,
+            "neighborhood": 0,
+            "memorable": 0,
+            "craving": 0,
+            "delicacy": 0,
+            "version": 0,
+            "volume": 0.02,
+            "play": 0,
+            "energy": 0,
+            "smile": 0,
+            "home": 0
+          },
+          "confidence": 0.97
+        },
+        "cta": {
+          "type": "choice",
+          "choice": "order_whatsapp",
+          "probabilities": {
+            "view_menu": 0.04,
+            "directions": 0,
+            "order_whatsapp": 0.96,
+            "download": 0,
+            "request_quote": 0,
+            "follow": 0,
+            "schedule": 0,
+            "trial_class": 0,
+            "free_assessment": 0,
+            "order_delivery": 0,
+            "book_table": 0,
+            "buy_now": 0,
+            "talk_to_expert": 0
+          },
+          "confidence": 0.95
+        },
+        "illustration": {
+          "type": "choice",
+          "choice": "retro",
+          "probabilities": {
+            "flat": 0,
+            "stickers": 0,
+            "retro": 1,
+            "organic": 0,
+            "geometric": 0,
+            "line_art": 0,
+            "glass": 0
+          },
+          "confidence": 1
+        },
+        "density": {
+          "type": "score",
+          "score": 2.01,
+          "legend": {
+            "0": "Very airy, very little information, minimalist",
+            "1": "Airy, only the essentials",
+            "2": "Balanced",
+            "3": "Lots of information and sections",
+            "4": "Dense, full of offers and details, retail style"
+          },
+          "probabilities": {
+            "0": 0,
+            "1": 0.33,
+            "2": 0.35,
+            "3": 0.3,
+            "4": 0.02
+          },
+          "confidence": 0.44
+        },
+        "button": {
+          "type": "choice",
+          "choice": "shadow_block",
+          "probabilities": {
+            "shadow_block": 1,
+            "soft": 0,
+            "straight": 0,
+            "pill": 0,
+            "outline": 0,
+            "gradient": 0
+          },
+          "confidence": 0.99
+        },
+        "corners": {
+          "type": "choice",
+          "choice": "sharp",
+          "probabilities": {
+            "round": 0.01,
+            "sharp": 0.63,
+            "soft": 0.36
+          },
+          "confidence": 0.45
+        },
+        "texture": {
+          "type": "choice",
+          "choice": "grain",
+          "probabilities": {
+            "grain": 1,
+            "dots": 0,
+            "none": 0,
+            "lines": 0
+          },
+          "confidence": 1
+        },
+        "section_menu": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "section_services": {
+          "type": "noul",
+          "noul": 0.3
+        },
+        "section_plans": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "section_how_it_works": {
+          "type": "noul",
+          "noul": 0.48
+        },
+        "section_booking": {
+          "type": "noul",
+          "noul": 0.08
+        },
+        "section_delivery": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "section_testimonials": {
+          "type": "noul",
+          "noul": 0.62
+        },
+        "section_before_after": {
+          "type": "noul",
+          "noul": 0.06
+        },
+        "section_team": {
+          "type": "noul",
+          "noul": 0.31
+        },
+        "section_about": {
+          "type": "noul",
+          "noul": 0.68
+        },
+        "section_gallery": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "section_numbers": {
+          "type": "noul",
+          "noul": 0.48
+        },
+        "section_client_logos": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "section_faq": {
+          "type": "noul",
+          "noul": 0.64
+        },
+        "section_location": {
+          "type": "noul",
+          "noul": 0.55
+        },
+        "section_lead_capture": {
+          "type": "noul",
+          "noul": 0.53
+        },
+        "seal_rating": {
+          "type": "noul",
+          "noul": 0.32
+        },
+        "seal_speed": {
+          "type": "noul",
+          "noul": 0.41
+        },
+        "seal_heritage": {
+          "type": "noul",
+          "noul": 0.2
+        },
+        "seal_guarantee": {
+          "type": "noul",
+          "noul": 0.16
+        }
+      }
+    },
+    {
+      "label": "🎨 Brand identity",
+      "n_questions": 8,
+      "latency_ms": 2703,
+      "cost": 0.000264978,
+      "cached": false,
+      "types": {
+        "choice": 8,
+        "score": 0,
+        "noul": 0
+      },
+      "model": "typesafe/jev-1.13-20260917",
+      "state": {
+        "person_speech": "I have a handmade burger shop in Jakarta called Brasa Burger, the vibe is very rock and roll, with loud music and a lot of attitude. We deliver through WhatsApp and I want to show the menu with prices.",
+        "context": "Live voice transcript (may be incomplete and unscored) of a person describing their own business. Based on it we will create a website, visual identity, Instagram carousels, email marketing (template and signature) and display ads. If you change your mind or correct something in the middle of your speech, the last thing said wins."
+      },
+      "questions": {
+        "palette": {
+          "type": "choice",
+          "instructions": "Which color palette best fits the business and the style the speaker wants? If they change their mind, follow their latest request.",
+          "criteria": {
+            "dallas": "Hot sauce red: Fire red, cream, maroon and mustard yellow: bold, spicy, loud street food with attitude",
+            "rock": "Night rock: Black, red and white with a rock edge: attitude, night, show",
+            "terracotta": "Terracotta and mustard: Warm earth tones (terracotta, mustard, cream): rustic and artisanal",
+            "italian": "Italian canteen: Tomato red, basil green and cream: Italian canteen, pizza, pasta, tradition",
+            "nude": "Nude and gold: Nude, rose and gold: delicate, feminine and premium (beauty, aesthetics)",
+            "luxury": "Black and gold: Black and gold: luxury, exclusive, nocturnal and sophisticated",
+            "wine": "Wine and cream: Wine, cream and discreet gold: elegant, gastronomy, wines, couples",
+            "sage": "Sage and wood: Sage green, cream and wood: natural, calm, organic, well-being",
+            "mint": "Fresh mint: Mint green, white and a coral touch: fresh, light, healthy, nutrition",
+            "tropical": "Tropical: Leaf green, orange and pink: tropical, vibrant, beach and acai",
+            "coffee": "Coffee and caramel: Coffee brown, cream and caramel: cozy, coffee shop, bakery",
+            "pastel": "Sweet pastel: Pastel tones (lilac, peach, mint): soft, sweet, confectionery, delicate",
+            "candy": "Toy colors: Bright and cheerful colors (pink, yellow, blue): childlike, fun, playful",
+            "clinical": "Clinical blue: Light blue and white: clean, hygienic, health, dentistry, clinic",
+            "lavender": "Lavender calm: Lavender and ash blue: calm, welcoming, therapy, psychology",
+            "corporate": "Corporate blue: Sea blue, white and light blue: trust, corporate, B2B, finance",
+            "night": "Blue night and gold: Golden blue night: sober, premium, law, finance, consulting",
+            "forest": "Classic green: Dark green and ivory: traditional, sober, reliable, classic",
+            "neon": "Graphite neon: Dark graphite with neon green: technology, innovation, games, futuristic",
+            "creative": "Creative purple: Vibrant purple and yellow: creative, young, agency, digital marketing",
+            "coral": "Petrol and coral: Petrol blue with coral: modern, creative, modern health, young",
+            "energy": "Orange energy: Vibrant orange and black: energy, sport, intensity, gym",
+            "yellow": "Yellow and black: Strong yellow and black: flashy, popular, promotions, construction, workshop",
+            "pink": "Pink night: Pink and black: bold, fashion, young beauty, nightlife",
+            "mediterranean": "Mediterranean: Cobalt blue, white and lemon yellow: fresh, summer, beach, guesthouse",
+            "retro": "Retro 70s: Burnt orange, mustard and brown: retro 70s, vintage, cool",
+            "mono": "Black and white: Minimalist black and white: modern, architecture, photography, conceptual fashion"
+          }
+        },
+        "font_pair": {
+          "type": "choice",
+          "instructions": "Which font pairing best fits the brand?",
+          "criteria": {
+            "didone": "Magazine didone: High-contrast didone serif, fashion magazine type + fine sans: luxury, sophistication, premium aesthetics, weddings",
+            "editorial": "Editorial serif: Modern editorial serif with charming italics + clean sans: elegant and contemporary, authorial cuisine, architecture",
+            "streetfood": "Street food poster: Tall condensed poster type in all caps + friendly rounded sans: bold, spicy, loud street food with attitude",
+            "poster": "Condensed poster: Heavy condensed in a high block, gig poster style: rock, sport, energy, promotions",
+            "geometric": "Modern geometric: Modern and clean geometric: technology, startups, architecture, contemporary brands",
+            "technical": "Technical grotesque: Technical grotesque with monospaced details: technology, data, software, digital agencies",
+            "humanist": "Cosy humanist: Soft and welcoming humanist: health, clinics, psychology, education, families",
+            "rounded": "Cute round: Round and cute, with a toy feel: children, pets, candy, fun",
+            "script": "Handmade cursive: Handmade cursive lettering + warm serif: confectionery, coffee, artisanal, affectionate, romantic",
+            "slab": "Sign slab: Robust slab serif sign lettering: workshop, construction, brewery, barbecue, rustic",
+            "vintage": "Vintage lettering: Vintage wide lettering + typewriter body: classic barbershop, tradition, retro",
+            "classic": "Classic serif: Classic book serif: tradition, trust, law, accounting, offices",
+            "spa": "Soft sensorial: Soft, light and sensory sans with contrast: spa, natural cosmetics, wellness, yoga",
+            "grotesque": "Swiss grotesque: Neutral Swiss grotesque, strong and direct: corporate, consulting, B2B, real estate",
+            "brutalist": "Brutalist mono: Monospaced brutalist style, with a visible grid: creative studio, urban fashion, gallery, technology with attitude",
+            "retro": "Retro 70s: Retro round display, 1970s sign lettering: cafeteria, ice cream shop, surfing, games, nostalgic fun",
+            "artistic": "Artistic expression: Expressive, wide and bold sans: design studio, authorial architecture, conceptual fashion, gallery, young and artistic brand",
+            "handwritten": "Casual handwriting: Casual handwriting, ticket lettering: neighborhood coffee shop, stationery, private classes, affectionate and relaxed brand"
+          }
+        },
+        "icon": {
+          "type": "choice",
+          "instructions": "What icon should be on the logo of this business?",
+          "criteria": {
+            "burger": "Hamburger: burger, snack, burger joint",
+            "fried_chicken": "Chicken drumstick: fried chicken drumstick, crispy chicken, ayam goreng, chicken restaurant",
+            "rooster": "Rooster: rooster head, chicken brand mascot, poultry, fried chicken",
+            "pizza": "Pizza: pizza slice, pizza, Italian food",
+            "coffee": "Coffee cup: cup of hot coffee, coffee shop, bakery",
+            "cupcake": "Cupcake: cupcake, cake, candy, confectionery",
+            "cutlery": "Fork and knife: fork and knife, restaurant, meal",
+            "cloche": "Served dish: dish with lid (cloche), fine dining restaurant, buffet",
+            "chef": "Chef hat: chef hat, kitchen, gastronomy",
+            "bowl": "Bowl: healthy food bowl, acai, salad, poke",
+            "wine_glass": "Wine glass: wine glass, romantic dinner, sophisticated bar",
+            "mug": "Mug: coffee mug or beer glass, bar, brewery",
+            "ice_cream": "Ice cream: ice cream cone, ice cream shop, dessert",
+            "wheat": "Wheat: wheat stalk, homemade bread, bakery, natural",
+            "flame": "Flame: flame of fire, hot, barbecue, passion, energy",
+            "leaf": "Leaf: green leaf, natural, organic, healthy, sustainable",
+            "sprout": "Sprout: plant sprout, growth, gardening, beginning",
+            "apple": "Apple: apple, nutrition, healthy eating, school",
+            "scissors": "Scissors: scissors, beauty salon, hairdresser, cut",
+            "mustache": "Mustache: mustache, barbershop, men's style",
+            "barber_pole": "Barber pole: classic barbershop striped pole",
+            "drop": "Drop: drop, skin, hydration, skincare, aesthetics, water",
+            "sparkle": "Sparkle: sparkle, aesthetics, beauty, cleaning, magic",
+            "flower": "Tulip: flower, tulip, flower shop, delicacy, feminine",
+            "lotus": "Lotus flower: lotus flower, yoga, meditation, spa, balance",
+            "tooth": "Tooth: tooth, dentist, dentistry, smile",
+            "heart": "Heart: heart, love, care, health, affection",
+            "pulse": "Heart rate: heart rate, health, medicine, physical therapy",
+            "stethoscope": "Stethoscope: stethoscope, doctor, clinic, consultation",
+            "health_cross": "Health cross: health cross, pharmacy, clinic, first aid",
+            "mind": "Mind: head with heart, psychology, therapy, mental health",
+            "hands": "Caring hands: hand holding a heart, care, embrace, therapy",
+            "dumbbell": "Dumbbell: dumbbell, gym, bodybuilding, training",
+            "paw": "Paw: dog or cat paw, pet shop, veterinary",
+            "bone": "Bone: dog bone, treats, pet",
+            "cat": "Cat: cat face, pets, cute",
+            "chart": "Rising chart: chart going up, growth, results, consulting, finance",
+            "briefcase": "Briefcase: executive briefcase, business, career",
+            "lamp": "Lamp: lit lamp, ideas, creativity, innovation",
+            "scales": "Scales of justice: scales of justice, law, balance",
+            "calculator": "Calculator: calculator, accounting, finance, taxes",
+            "shield": "Shield: shield with check, security, protection, trust, safe",
+            "gear": "Gear: gear, technology, processes, engineering, mechanics",
+            "code": "Code: code </>, software, programming, technology",
+            "rocket": "Rocket: rocket, startup, rapid growth, launch",
+            "megaphone": "Megaphone: megaphone, marketing, advertising",
+            "target": "Target: target with arrow, goals, focus, strategy",
+            "chat": "Chat: speech bubbles, languages, communication, service",
+            "book": "Open book: open book, education, courses, reading",
+            "graduation_cap": "Graduation cap: graduation, education, courses, training",
+            "pencil": "Pencil: pencil, school, design, creation",
+            "globe": "Globe: globe, languages, travel, international",
+            "star": "Star: star, highlight, quality, children, success",
+            "home": "Home: house, real estate, home, renovation",
+            "key": "Key: key, real estate, rent, security",
+            "building": "Building: building, company, commercial property, construction company",
+            "compass": "Compass: drawing compass, architecture, design",
+            "hammer": "Hammer: hammer, construction, renovation, carpentry",
+            "paint_roller": "Paint roller: paint roller, painting, renovation, decoration",
+            "wrench": "Wrench: repair, fixing, maintenance, service",
+            "car": "Car: car, mechanical workshop, auto center, transport",
+            "hanger": "Hanger: clothes hanger, fashion, clothing store, closet",
+            "tshirt": "T-shirt: t-shirt, casual fashion, uniforms",
+            "shopping_bag": "Shopping bag: shopping bag, store, retail, online shopping",
+            "storefront": "Storefront: storefront with awning, neighborhood shop",
+            "price_tag": "Price tag: price tag, promotions, offers",
+            "diamond": "Diamond: diamond, jewelry, luxury, exclusive",
+            "crown": "Crown: crown, royalty, premium, best, barbershop",
+            "camera": "Camera: camera, photography, video, photo shoot",
+            "rings": "Rings: wedding rings, marriage, engagement, romantic events",
+            "balloon": "Party balloon: party balloon, birthday, children's parties, events",
+            "gift": "Gift: gift box, presents, special dates",
+            "bed": "Bed: bed, hostel, hotel, lodging, rest",
+            "sun": "Sun: sun, summer, beach, energy, joy",
+            "wave": "Wave: beach, surf, sea, vacation",
+            "mountain": "Mountain: mountains, nature, tourism, adventure, trails",
+            "paper_plane": "Paper plane: paper airplane, travel, fast shipping, marketing",
+            "guitar": "Guitar: guitar, rock, live music, bar, attitude",
+            "music_note": "Musical note: musical notes, music, music lessons, shows",
+            "lightning": "Lightning: lightning bolt, energy, speed, electricity, attitude",
+            "clock": "Clock: clock, punctuality, speed, scheduling",
+            "delivery_motorcycle": "Delivery motorcycle: delivery bike, delivery, courier"
+          }
+        },
+        "shape": {
+          "type": "choice",
+          "instructions": "What shape frame matches the logo symbol?",
+          "criteria": {
+            "circle": "Full circle: friendly, universal",
+            "rounded_square": "Rounded-corner square, app icon style: modern, digital",
+            "hexagon": "Hexagon: technical, structured, engineering, hive",
+            "shield": "Shield or coat of arms: tradition, protection, club, classic barbershop",
+            "seal": "Double-ring circular seal, stamp style: handmade, vintage, brewery, coffee",
+            "leaf": "Organic leaf or drop shape: natural, soft, well-being",
+            "none": "No frame: just the loose icon, minimalist"
+          }
+        },
+        "layout": {
+          "type": "choice",
+          "instructions": "How should the logo of this business be laid out?",
+          "criteria": {
+            "horizontal": "Symbol on the left and the name next to it: classic and versatile",
+            "stacked": "Symbol on top and name below, centered: balanced, institutional",
+            "badge": "Circular emblem with the name written around it: vintage, artisanal, club",
+            "monogram": "Monogram with initials inside the shape + name next to it: elegant, personal, liberal professional",
+            "signature": "Big name as a signature, with the small symbol as a highlight: modern brand or author"
+          }
+        },
+        "name_case": {
+          "type": "choice",
+          "instructions": "How should the name be written on the logo?",
+          "criteria": {
+            "uppercase": "Uppercase, widely spaced name: strong, classic, imposing",
+            "title_case": "Name with capitalized initials: balanced and natural",
+            "lowercase": "Lowercase name: modern, light, relaxed"
+          }
+        },
+        "style": {
+          "type": "choice",
+          "instructions": "What style of logo matches this business, the brand personality and what the person asked for?",
+          "criteria": {
+            "classic": "Classic: symbol in a simple frame with the name next to it; use only when none of the other styles clearly matches the brand's personality",
+            "wordmark": "Only the name (typographic logo), large and elegant, with a touch of color: minimalist, editorial, premium, modern",
+            "block": "Solid color block with a cut-out symbol and a strong name beside it: direct, modern, delivery, retail, services",
+            "stamp": "Stamp or circular seal with worn paint texture, name curved around and stars: handmade, vintage, brewery, coffee shop, barbershop, rock",
+            "monogram": "Luxury monogram: initials inside a fine diamond and the name well spaced below: sophisticated, jewelry, fashion, premium clinic, law",
+            "bauhaus": "Geometric composition of circle, colorful half-circle and square, Bauhaus style: creative, architecture, art school, bold",
+            "poster": "Name stacked in huge letters, poster style, with a color band and round seal: energy, rock, sport, gym, events",
+            "handwritten": "Name written by hand in cursive with a brush underline: confectionery, coffee, artisanal, affectionate, romantic",
+            "app": "Application icon with gradient and a clean name next to it: technology, startup, app, fintech, digital",
+            "organic": "Organic leaf or blob shape with the symbol and a soft name: natural, well-being, plants, organic, spa"
+          }
+        },
+        "slogan": {
+          "type": "choice",
+          "instructions": "What slogan goes with this business?",
+          "criteria": {
+            "chicken": "“Crispy chicken. Warm rice. Since 1998.” — Fried chicken, rice bowls, family recipe with history",
+            "memory": "“A taste that becomes a memory.” — Memorable and comforting food",
+            "soul": "“Made with soul.” — Craftsmanship and authentic",
+            "your_day": "“Our way, your day.” — Relaxed and close",
+            "quality": "“Quality you can taste.” — Quality and care",
+            "care": "“Care you can see.” — Health, beauty and wellness",
+            "simple": "“Just like that.” — Modern, practical, minimalist",
+            "passion": "“Passion in every detail.” — Dedication and care",
+            "trust": "“Trust that generates results.” — Professional and business services",
+            "grow": "“Smart thinking that helps you grow.” — Consulting, technology, B2B",
+            "wellbeing": "“Real well-being.” — Health, well-being, calm",
+            "tradition": "“Tradition and taste forever.” — Traditional, with history",
+            "volume": "“High volume, high flavor.” — Rock, attitude, memorable food",
+            "art": "“Art, technique and care.” — Authorial and technical work",
+            "your_home": "“This is your home.” — Cosy, familiar",
+            "deserve": "“Because you deserve the best.” — Premium and thoughtful",
+            "energy": "“Energy that moves you.” — Sports, energy, drive",
+            "beauty": "“Beauty that feels like you.” — Beauty, self-esteem",
+            "adventure": "“Learning is an adventure.” — Education, children",
+            "last": "“Made to last.” — Works, workshops, durable products",
+            "tasty": "“Quick, easy and tasty.” — Delivery, convenience, food",
+            "precision": "“Precision in every detail.” — Technical, health, engineering",
+            "partnership": "“More than a service, a partnership.” — Relationship with companies",
+            "natural": "“Natural as it should be.” — Natural, organic, healthy",
+            "classic": "“Classic never goes out of style.” — Classic, elegant, timeless",
+            "moments": "“Little details, big moments.” — Delicate, parties, special occasions",
+            "home": "“Where you feel at home.” — Hospitality, real estate, lodging"
+          }
+        }
+      },
+      "answers": {
+        "palette": {
+          "type": "choice",
+          "choice": "rock",
+          "probabilities": {
+            "tropical": 0,
+            "coral": 0,
+            "corporate": 0,
+            "candy": 0,
+            "lavender": 0,
+            "wine": 0,
+            "creative": 0,
+            "rock": 1,
+            "mediterranean": 0,
+            "sage": 0,
+            "mono": 0,
+            "luxury": 0,
+            "neon": 0,
+            "coffee": 0,
+            "terracotta": 0,
+            "mint": 0,
+            "energy": 0,
+            "clinical": 0,
+            "forest": 0,
+            "yellow": 0,
+            "pastel": 0,
+            "italian": 0,
+            "pink": 0,
+            "retro": 0,
+            "nude": 0,
+            "night": 0
+          },
+          "confidence": 1
+        },
+        "font_pair": {
+          "type": "choice",
+          "choice": "poster",
+          "probabilities": {
+            "grotesque": 0,
+            "script": 0,
+            "rounded": 0,
+            "technical": 0,
+            "geometric": 0,
+            "artistic": 0,
+            "didone": 0,
+            "editorial": 0,
+            "slab": 0.04,
+            "brutalist": 0,
+            "humanist": 0,
+            "classic": 0,
+            "vintage": 0,
+            "spa": 0,
+            "retro": 0,
+            "poster": 0.96,
+            "handwritten": 0
+          },
+          "confidence": 0.95
+        },
+        "icon": {
+          "type": "choice",
+          "choice": "burger",
+          "probabilities": {
+            "crown": 0,
+            "ice_cream": 0,
+            "sparkle": 0,
+            "graduation_cap": 0,
+            "guitar": 0.04,
+            "sprout": 0,
+            "bowl": 0,
+            "drop": 0,
+            "megaphone": 0,
+            "lamp": 0,
+            "code": 0,
+            "price_tag": 0,
+            "target": 0,
+            "chart": 0,
+            "shield": 0,
+            "bone": 0,
+            "mind": 0,
+            "cutlery": 0,
+            "diamond": 0,
+            "burger": 0.76,
+            "barber_pole": 0,
+            "gift": 0,
+            "sun": 0,
+            "cloche": 0,
+            "tooth": 0,
+            "chef": 0,
+            "scales": 0,
+            "hands": 0,
+            "briefcase": 0,
+            "car": 0,
+            "pizza": 0,
+            "tshirt": 0,
+            "wine_glass": 0,
+            "hammer": 0,
+            "hanger": 0,
+            "wheat": 0,
+            "delivery_motorcycle": 0,
+            "mug": 0,
+            "camera": 0,
+            "mountain": 0,
+            "lotus": 0,
+            "key": 0,
+            "chat": 0,
+            "home": 0,
+            "leaf": 0,
+            "clock": 0,
+            "pulse": 0,
+            "wrench": 0,
+            "mustache": 0,
+            "gear": 0,
+            "bed": 0,
+            "rings": 0,
+            "stethoscope": 0,
+            "rocket": 0,
+            "storefront": 0,
+            "paint_roller": 0,
+            "balloon": 0,
+            "calculator": 0,
+            "wave": 0,
+            "flame": 0.2,
+            "paper_plane": 0,
+            "health_cross": 0,
+            "music_note": 0,
+            "book": 0,
+            "dumbbell": 0,
+            "heart": 0,
+            "cupcake": 0,
+            "apple": 0,
+            "globe": 0,
+            "building": 0,
+            "coffee": 0,
+            "flower": 0,
+            "cat": 0,
+            "scissors": 0,
+            "star": 0,
+            "shopping_bag": 0,
+            "pencil": 0,
+            "lightning": 0,
+            "paw": 0,
+            "compass": 0
+          },
+          "confidence": 0.75
+        },
+        "shape": {
+          "type": "choice",
+          "choice": "seal",
+          "probabilities": {
+            "shield": 0.04,
+            "leaf": 0,
+            "circle": 0.01,
+            "none": 0.26,
+            "hexagon": 0,
+            "rounded_square": 0.01,
+            "seal": 0.67
+          },
+          "confidence": 0.62
+        },
+        "layout": {
+          "type": "choice",
+          "choice": "badge",
+          "probabilities": {
+            "horizontal": 0.15,
+            "stacked": 0.01,
+            "signature": 0.1,
+            "monogram": 0,
+            "badge": 0.74
+          },
+          "confidence": 0.68
+        },
+        "name_case": {
+          "type": "choice",
+          "choice": "uppercase",
+          "probabilities": {
+            "uppercase": 0.71,
+            "lowercase": 0.02,
+            "title_case": 0.27
+          },
+          "confidence": 0.56
+        },
+        "style": {
+          "type": "choice",
+          "choice": "poster",
+          "probabilities": {
+            "handwritten": 0,
+            "organic": 0,
+            "wordmark": 0,
+            "block": 0,
+            "stamp": 0.49,
+            "bauhaus": 0,
+            "monogram": 0,
+            "poster": 0.51,
+            "classic": 0,
+            "app": 0
+          },
+          "confidence": 0.45
+        },
+        "slogan": {
+          "type": "choice",
+          "choice": "volume",
+          "probabilities": {
+            "adventure": 0,
+            "care": 0,
+            "your_home": 0,
+            "tasty": 0.01,
+            "trust": 0,
+            "classic": 0,
+            "quality": 0,
+            "volume": 0.92,
+            "grow": 0,
+            "precision": 0,
+            "simple": 0,
+            "soul": 0.07,
+            "tradition": 0,
+            "memory": 0,
+            "art": 0,
+            "energy": 0,
+            "last": 0,
+            "partnership": 0,
+            "passion": 0,
+            "your_day": 0,
+            "beauty": 0,
+            "wellbeing": 0,
+            "natural": 0,
+            "deserve": 0,
+            "moments": 0,
+            "home": 0
+          },
+          "confidence": 0.9
+        }
+      }
+    },
+    {
+      "label": "📸 Carousels",
+      "n_questions": 22,
+      "latency_ms": 2691,
+      "cost": 0.000248976,
+      "cached": false,
+      "types": {
+        "choice": 22,
+        "score": 0,
+        "noul": 0
+      },
+      "model": "typesafe/jev-1.13-20260917",
+      "state": {
+        "person_speech": "I have a handmade burger shop in Jakarta called Brasa Burger, the vibe is very rock and roll, with loud music and a lot of attitude. We deliver through WhatsApp and I want to show the menu with prices.",
+        "context": "Live voice transcript (may be incomplete and unscored) of a person describing their own business. Based on it we will create a website, visual identity, Instagram carousels, email marketing (template and signature) and display ads. If you change your mind or correct something in the middle of your speech, the last thing said wins."
+      },
+      "questions": {
+        "carousel_style": {
+          "type": "choice",
+          "instructions": "What visual style should the Instagram carousel series of this business have, matching the brand and what the person asked for?",
+          "criteria": {
+            "editorial": "Magazine editorial: large serif, fine rules, elegant numbering and very airy",
+            "impact": "Impact poster: giant typography, saturated color, strong contrast and bold cuts",
+            "minimal": "Swiss minimalist: rigid grid, left aligned, no ornaments, only typography and color",
+            "collage": "Fun collage: stickers, cut-out shapes, hand-drawn arrows and slight rotation",
+            "luxury": "Discreet luxury: deep background or cream, fine gold details, well-spaced letters",
+            "tech": "Data and precision: technical grid, large numbers, charts and line icons"
+          }
+        },
+        "carousel1_format": {
+          "type": "choice",
+          "instructions": "Carousel 1 of 3 on Instagram for this business (presentation carousel, to attract new followers), with 6 slides. Which carousel format works best?",
+          "criteria": {
+            "manifesto": "Brand manifesto: a strong phrase per slide, telling what the brand believes",
+            "reasons": "Reasons for choosing the brand, one per slide, with a large number and proof at the end",
+            "presentation": "Complete presentation: who we are, what we do, how it works and numbers",
+            "story": "The story behind the brand: how it started, behind the scenes, team and today"
+          }
+        },
+        "carousel1_hook": {
+          "type": "choice",
+          "instructions": "Carousel 1 of 3 on Instagram for this business (presentation carousel, to attract new followers), with 6 slides. What cover title (hook) will make the audience stop scrolling and swipe?",
+          "criteria": {
+            "arrived": "“{name} has arrived{in_city}!” — Announces arrival or opening, with excitement",
+            "nice_to_meet": "“Nice to meet you, {name}.” — Nice and direct presentation of the brand",
+            "meet": "“Meet {name} in 6 slides” — Invitation to get to know the whole brand",
+            "more_than": "“Come for the {product}. Stay for the experience.” — Provocative contrast: goes beyond the product",
+            "commitment": "“Our commitment: {angle}.” — Manifesto and brand commitment",
+            "we_believe": "“What we believe” — Manifesto: brand values, one per slide",
+            "secret": "“{Angle}.” — Reveals the selling point and creates curiosity",
+            "reasons": "“3 Reasons to Choose {name}” — List of reasons, informative and direct",
+            "why": "“Why do so many people come back?” — Curiosity: explains what makes customers come back",
+            "how_it_began": "“How did it all begin?” — Storytelling: the origin of the brand",
+            "behind": "“Behind every detail” — Shows behind the scenes and process",
+            "made_for": "“Made {for_audience}.” — Speaks directly to the target audience",
+            "different": "“It's different here.” — Bold and short positioning"
+          }
+        },
+        "carousel1_angle": {
+          "type": "choice",
+          "instructions": "Carousel 1 of 3 on Instagram for this business (presentation carousel, to attract new followers), with 6 slides. Which selling point should this carousel highlight?",
+          "criteria": {
+            "quality": "Product or service quality: ingredients, materials, craftsmanship",
+            "speed": "Speed: fast delivery or agile service",
+            "price": "Fair price, promotions, value for money",
+            "experience": "Experience: atmosphere, vibe, memorable experience",
+            "exclusivity": "Exclusivity: sophistication, something unique and original",
+            "convenience": "Convenience: easy to order, buy or book",
+            "trust": "Trust: credibility, reviews, proven experience",
+            "results": "Results: the transformation or benefit a person feels",
+            "community": "Community: close relationship, partnership, neighborhood"
+          }
+        },
+        "carousel1_background": {
+          "type": "choice",
+          "instructions": "Carousel 1 of 3 on Instagram for this business (presentation carousel, to attract new followers), with 6 slides. Which background color scheme matches the brand?",
+          "criteria": {
+            "solid": "Solid brand color, strong and direct",
+            "gradient": "Gradient between the brand colors, vibrant",
+            "dark": "Dark and dramatic background, color highlights",
+            "light": "Light paper background, editorial and clean",
+            "pattern": "Repeated pattern with the brand icon, fun",
+            "illustration": "Large product illustration filling the post"
+          }
+        },
+        "carousel1_item": {
+          "type": "choice",
+          "instructions": "Carousel 1 of 3 on Instagram for this business (presentation carousel, to attract new followers), with 6 slides. Which product or service should be highlighted?",
+          "criteria": {
+            "best_seller": "The best-selling product or service, the flagship item",
+            "premium": "The most sophisticated premium product or service",
+            "entry": "The most accessible entry product or service",
+            "new": "The new arrival, the launch"
+          }
+        },
+        "carousel1_caption": {
+          "type": "choice",
+          "instructions": "Carousel 1 of 3 on Instagram for this business (presentation carousel, to attract new followers), with 6 slides. What caption style fits?",
+          "criteria": {
+            "short": "Short and direct, a phrase and the call to action",
+            "story": "Tell a little story about the brand",
+            "list": "List of benefits with markers",
+            "question": "Ends with a question to generate comments",
+            "urgency": "Short-term urgency and scarcity",
+            "educational": "Educational, teaches something useful"
+          }
+        },
+        "carousel1_cta": {
+          "type": "choice",
+          "instructions": "Carousel 1 of 3 on Instagram for this business (presentation carousel, to attract new followers), with 6 slides. What call to action should be used on the last slide and at the end of the caption?",
+          "criteria": {
+            "bio": "“Link in bio” — Link in bio",
+            "direct": "“DM us” — Send a direct message",
+            "whats": "“Message us on WhatsApp” — Message or talk on WhatsApp",
+            "comment": "“Comment below” — Comment on the post",
+            "save": "“Save it for later” — Save the post",
+            "tag": "“Tag a friend” — Tag friends",
+            "schedule": "“Book via link in bio” — Book through the link in bio"
+          }
+        },
+        "carousel2_format": {
+          "type": "choice",
+          "instructions": "Carousel 2 of 3 on Instagram for this business (sales carousel, to generate orders, bookings or quotes), with 6 slides. Which carousel format works best?",
+          "criteria": {
+            "showcase": "Product or service display: one per slide, with description and price",
+            "offer": "Urgent offer: promotion, what is included, how to claim it and the deadline",
+            "step_by_step": "How to buy, order or book in 3 simple steps, with the call to action at the end",
+            "comparison": "The usual way × our way, side by side, slide by slide"
+          }
+        },
+        "carousel2_hook": {
+          "type": "choice",
+          "instructions": "Carousel 2 of 3 on Instagram for this business (sales carousel, to generate orders, bookings or quotes), with 6 slides. What cover title (hook) will make the audience stop scrolling and swipe?",
+          "criteria": {
+            "today_only": "“Only today: {short_offer}!” — Urgency: offer ending today",
+            "first_time": "“First time? Get {short_offer}” — Welcome offer for new customers",
+            "last_call": "“Last call: {short_offer}” — Strong urgency, end of promotion",
+            "price": "“{item} for {price}” — Highlights the price of a product",
+            "craving": "“Find your new favorite” — Desire and impulse: food, delivery, products",
+            "full_menu": "“Our {items_lower}, slide by slide” — Show the complete catalog or menu",
+            "worth_it": "“Worth every penny: {item}” — Value for money of an item",
+            "open_schedule": "“Open bookings for {month}” — Announces available times to book",
+            "spots_left": "“Last spots of the week” — Limited slots or openings",
+            "how_to": "“How to order in 3 steps” — Explains the purchase or booking path",
+            "quote": "“Free quote in 24 hours” — Invites people to request a quote: services and businesses",
+            "minutes": "“Your order in minutes” — Fast delivery or service",
+            "common_way": "“The usual way × the {name} way” — Side-by-side comparison with the usual way",
+            "benefits": "“Everything you get from {name}” — Benefits in comparison, to convince"
+          }
+        },
+        "carousel2_angle": {
+          "type": "choice",
+          "instructions": "Carousel 2 of 3 on Instagram for this business (sales carousel, to generate orders, bookings or quotes), with 6 slides. Which selling point should this carousel highlight?",
+          "criteria": {
+            "quality": "Product or service quality: ingredients, materials, craftsmanship",
+            "speed": "Speed: fast delivery or agile service",
+            "price": "Fair price, promotions, value for money",
+            "experience": "Experience: atmosphere, vibe, memorable experience",
+            "exclusivity": "Exclusivity: sophistication, something unique and original",
+            "convenience": "Convenience: easy to order, buy or book",
+            "trust": "Trust: credibility, reviews, proven experience",
+            "results": "Results: the transformation or benefit a person feels",
+            "community": "Community: close relationship, partnership, neighborhood"
+          }
+        },
+        "carousel2_background": {
+          "type": "choice",
+          "instructions": "Carousel 2 of 3 on Instagram for this business (sales carousel, to generate orders, bookings or quotes), with 6 slides. Which background color scheme matches the brand?",
+          "criteria": {
+            "solid": "Solid brand color, strong and direct",
+            "gradient": "Gradient between the brand colors, vibrant",
+            "dark": "Dark and dramatic background, color highlights",
+            "light": "Light paper background, editorial and clean",
+            "pattern": "Repeated pattern with the brand icon, fun",
+            "illustration": "Large product illustration filling the post"
+          }
+        },
+        "carousel2_item": {
+          "type": "choice",
+          "instructions": "Carousel 2 of 3 on Instagram for this business (sales carousel, to generate orders, bookings or quotes), with 6 slides. Which product or service should be highlighted?",
+          "criteria": {
+            "best_seller": "The best-selling product or service, the flagship item",
+            "premium": "The most sophisticated premium product or service",
+            "entry": "The most accessible entry product or service",
+            "new": "The new arrival, the launch"
+          }
+        },
+        "carousel2_caption": {
+          "type": "choice",
+          "instructions": "Carousel 2 of 3 on Instagram for this business (sales carousel, to generate orders, bookings or quotes), with 6 slides. What caption style fits?",
+          "criteria": {
+            "short": "Short and direct, a phrase and the call to action",
+            "story": "Tell a little story about the brand",
+            "list": "List of benefits with markers",
+            "question": "Ends with a question to generate comments",
+            "urgency": "Short-term urgency and scarcity",
+            "educational": "Educational, teaches something useful"
+          }
+        },
+        "carousel2_cta": {
+          "type": "choice",
+          "instructions": "Carousel 2 of 3 on Instagram for this business (sales carousel, to generate orders, bookings or quotes), with 6 slides. What call to action should be used on the last slide and at the end of the caption?",
+          "criteria": {
+            "bio": "“Link in bio” — Link in bio",
+            "direct": "“DM us” — Send a direct message",
+            "whats": "“Message us on WhatsApp” — Message or talk on WhatsApp",
+            "comment": "“Comment below” — Comment on the post",
+            "save": "“Save it for later” — Save the post",
+            "tag": "“Tag a friend” — Tag friends",
+            "schedule": "“Book via link in bio” — Book through the link in bio"
+          }
+        },
+        "carousel3_format": {
+          "type": "choice",
+          "instructions": "Carousel 3 of 3 on Instagram for this business (relationship carousel, to build trust, engagement and win customers back), with 6 slides. Which carousel format works best?",
+          "criteria": {
+            "faq": "Frequently asked questions, one per slide: raises doubts and objections",
+            "testimonials": "Customer testimonials with stars and average rating: social proof",
+            "behind_the_scenes": "Behind the scenes: a day in the routine, the process and the team that makes it happen",
+            "before_after": "Before and after the transformation, with the result and a testimonial",
+            "tip": "Educational content to save: a tip explained in parts"
+          }
+        },
+        "carousel3_hook": {
+          "type": "choice",
+          "instructions": "Carousel 3 of 3 on Instagram for this business (relationship carousel, to build trust, engagement and win customers back), with 6 slides. What cover title (hook) will make the audience stop scrolling and swipe?",
+          "criteria": {
+            "what_they_say": "“What do they say about us?” — Customer testimonial, social proof",
+            "come_back": "“You know you want to come back.” — Short and confident social proof",
+            "thank_you": "“{num_sales} {num_reviews} Thank you!” — Gratitude with a milestone number",
+            "questions": "“Your doubts, answered” — Frequently asked questions, raises questions",
+            "myth": "“Myth or truth?” — Debunks myths of the segment, educational",
+            "did_you_know": "“Did you know?” — Educational curiosity",
+            "tip": "“Quick tip: {tip_title}” — Useful content: a practical tip",
+            "mistake": "“The mistake that almost everyone makes” — Alerts to a common mistake, educational",
+            "save_post": "“Save this post for later” — Content to save, very useful",
+            "routine": "“One day in our routine” — Day-to-day behind the scenes",
+            "team": "“Who makes it happen?” — Presents the team and humanizes the brand",
+            "before_after": "“Before and after” — Shows the transformation",
+            "transformation": "“The difference a detail makes” — Transformation focused on a detail"
+          }
+        },
+        "carousel3_angle": {
+          "type": "choice",
+          "instructions": "Carousel 3 of 3 on Instagram for this business (relationship carousel, to build trust, engagement and win customers back), with 6 slides. Which selling point should this carousel highlight?",
+          "criteria": {
+            "quality": "Product or service quality: ingredients, materials, craftsmanship",
+            "speed": "Speed: fast delivery or agile service",
+            "price": "Fair price, promotions, value for money",
+            "experience": "Experience: atmosphere, vibe, memorable experience",
+            "exclusivity": "Exclusivity: sophistication, something unique and original",
+            "convenience": "Convenience: easy to order, buy or book",
+            "trust": "Trust: credibility, reviews, proven experience",
+            "results": "Results: the transformation or benefit a person feels",
+            "community": "Community: close relationship, partnership, neighborhood"
+          }
+        },
+        "carousel3_background": {
+          "type": "choice",
+          "instructions": "Carousel 3 of 3 on Instagram for this business (relationship carousel, to build trust, engagement and win customers back), with 6 slides. Which background color scheme matches the brand?",
+          "criteria": {
+            "solid": "Solid brand color, strong and direct",
+            "gradient": "Gradient between the brand colors, vibrant",
+            "dark": "Dark and dramatic background, color highlights",
+            "light": "Light paper background, editorial and clean",
+            "pattern": "Repeated pattern with the brand icon, fun",
+            "illustration": "Large product illustration filling the post"
+          }
+        },
+        "carousel3_item": {
+          "type": "choice",
+          "instructions": "Carousel 3 of 3 on Instagram for this business (relationship carousel, to build trust, engagement and win customers back), with 6 slides. Which product or service should be highlighted?",
+          "criteria": {
+            "best_seller": "The best-selling product or service, the flagship item",
+            "premium": "The most sophisticated premium product or service",
+            "entry": "The most accessible entry product or service",
+            "new": "The new arrival, the launch"
+          }
+        },
+        "carousel3_caption": {
+          "type": "choice",
+          "instructions": "Carousel 3 of 3 on Instagram for this business (relationship carousel, to build trust, engagement and win customers back), with 6 slides. What caption style fits?",
+          "criteria": {
+            "short": "Short and direct, a phrase and the call to action",
+            "story": "Tell a little story about the brand",
+            "list": "List of benefits with markers",
+            "question": "Ends with a question to generate comments",
+            "urgency": "Short-term urgency and scarcity",
+            "educational": "Educational, teaches something useful"
+          }
+        },
+        "carousel3_cta": {
+          "type": "choice",
+          "instructions": "Carousel 3 of 3 on Instagram for this business (relationship carousel, to build trust, engagement and win customers back), with 6 slides. What call to action should be used on the last slide and at the end of the caption?",
+          "criteria": {
+            "bio": "“Link in bio” — Link in bio",
+            "direct": "“DM us” — Send a direct message",
+            "whats": "“Message us on WhatsApp” — Message or talk on WhatsApp",
+            "comment": "“Comment below” — Comment on the post",
+            "save": "“Save it for later” — Save the post",
+            "tag": "“Tag a friend” — Tag friends",
+            "schedule": "“Book via link in bio” — Book through the link in bio"
+          }
+        }
+      },
+      "answers": {
+        "carousel_style": {
+          "type": "choice",
+          "choice": "impact",
+          "probabilities": {
+            "impact": 0.97,
+            "tech": 0,
+            "luxury": 0,
+            "minimal": 0,
+            "collage": 0.03,
+            "editorial": 0
+          },
+          "confidence": 0.97
+        },
+        "carousel1_format": {
+          "type": "choice",
+          "choice": "presentation",
+          "probabilities": {
+            "reasons": 0.19,
+            "presentation": 0.61,
+            "story": 0.07,
+            "manifesto": 0.13
+          },
+          "confidence": 0.47
+        },
+        "carousel1_hook": {
+          "type": "choice",
+          "choice": "more_than",
+          "probabilities": {
+            "meet": 0.3,
+            "we_believe": 0,
+            "made_for": 0.02,
+            "arrived": 0.08,
+            "commitment": 0,
+            "secret": 0.04,
+            "how_it_began": 0,
+            "why": 0.02,
+            "behind": 0,
+            "reasons": 0.02,
+            "more_than": 0.45,
+            "nice_to_meet": 0,
+            "different": 0.07
+          },
+          "confidence": 0.4
+        },
+        "carousel1_angle": {
+          "type": "choice",
+          "choice": "experience",
+          "probabilities": {
+            "quality": 0.04,
+            "experience": 0.96,
+            "convenience": 0,
+            "price": 0,
+            "trust": 0,
+            "community": 0,
+            "speed": 0,
+            "results": 0,
+            "exclusivity": 0
+          },
+          "confidence": 0.95
+        },
+        "carousel1_background": {
+          "type": "choice",
+          "choice": "dark",
+          "probabilities": {
+            "light": 0,
+            "gradient": 0.01,
+            "dark": 0.99,
+            "illustration": 0,
+            "pattern": 0,
+            "solid": 0
+          },
+          "confidence": 0.98
+        },
+        "carousel1_item": {
+          "type": "choice",
+          "choice": "best_seller",
+          "probabilities": {
+            "new": 0,
+            "entry": 0.01,
+            "premium": 0.02,
+            "best_seller": 0.97
+          },
+          "confidence": 0.96
+        },
+        "carousel1_caption": {
+          "type": "choice",
+          "choice": "short",
+          "probabilities": {
+            "question": 0.04,
+            "short": 0.43,
+            "story": 0.39,
+            "educational": 0,
+            "list": 0.14,
+            "urgency": 0
+          },
+          "confidence": 0.32
+        },
+        "carousel1_cta": {
+          "type": "choice",
+          "choice": "whats",
+          "probabilities": {
+            "whats": 0.95,
+            "save": 0,
+            "comment": 0,
+            "tag": 0,
+            "schedule": 0,
+            "direct": 0,
+            "bio": 0.05
+          },
+          "confidence": 0.93
+        },
+        "carousel2_format": {
+          "type": "choice",
+          "choice": "showcase",
+          "probabilities": {
+            "offer": 0.04,
+            "showcase": 0.85,
+            "comparison": 0,
+            "step_by_step": 0.11
+          },
+          "confidence": 0.79
+        },
+        "carousel2_hook": {
+          "type": "choice",
+          "choice": "craving",
+          "probabilities": {
+            "quote": 0,
+            "craving": 0.75,
+            "today_only": 0,
+            "open_schedule": 0,
+            "minutes": 0,
+            "how_to": 0,
+            "worth_it": 0,
+            "spots_left": 0,
+            "price": 0.01,
+            "benefits": 0,
+            "first_time": 0,
+            "common_way": 0,
+            "full_menu": 0.24,
+            "last_call": 0
+          },
+          "confidence": 0.72
+        },
+        "carousel2_angle": {
+          "type": "choice",
+          "choice": "price",
+          "probabilities": {
+            "quality": 0.18,
+            "experience": 0.28,
+            "convenience": 0.22,
+            "community": 0,
+            "trust": 0,
+            "price": 0.3,
+            "speed": 0,
+            "results": 0.01,
+            "exclusivity": 0.01
+          },
+          "confidence": 0.22
+        },
+        "carousel2_background": {
+          "type": "choice",
+          "choice": "dark",
+          "probabilities": {
+            "light": 0,
+            "illustration": 0,
+            "dark": 0.98,
+            "pattern": 0,
+            "gradient": 0.01,
+            "solid": 0.01
+          },
+          "confidence": 0.97
+        },
+        "carousel2_item": {
+          "type": "choice",
+          "choice": "best_seller",
+          "probabilities": {
+            "new": 0.01,
+            "entry": 0.01,
+            "premium": 0.03,
+            "best_seller": 0.95
+          },
+          "confidence": 0.93
+        },
+        "carousel2_caption": {
+          "type": "choice",
+          "choice": "short",
+          "probabilities": {
+            "question": 0.03,
+            "short": 0.41,
+            "story": 0.02,
+            "educational": 0,
+            "list": 0.4,
+            "urgency": 0.14
+          },
+          "confidence": 0.29
+        },
+        "carousel2_cta": {
+          "type": "choice",
+          "choice": "whats",
+          "probabilities": {
+            "whats": 1,
+            "save": 0,
+            "comment": 0,
+            "schedule": 0,
+            "tag": 0,
+            "direct": 0,
+            "bio": 0
+          },
+          "confidence": 1
+        },
+        "carousel3_format": {
+          "type": "choice",
+          "choice": "behind_the_scenes",
+          "probabilities": {
+            "before_after": 0,
+            "testimonials": 0.39,
+            "faq": 0.04,
+            "tip": 0.04,
+            "behind_the_scenes": 0.53
+          },
+          "confidence": 0.41
+        },
+        "carousel3_hook": {
+          "type": "choice",
+          "choice": "what_they_say",
+          "probabilities": {
+            "questions": 0.01,
+            "routine": 0.12,
+            "save_post": 0.07,
+            "team": 0.13,
+            "transformation": 0.01,
+            "tip": 0.01,
+            "did_you_know": 0.01,
+            "come_back": 0.12,
+            "thank_you": 0.01,
+            "myth": 0.02,
+            "what_they_say": 0.48,
+            "mistake": 0.01,
+            "before_after": 0
+          },
+          "confidence": 0.44
+        },
+        "carousel3_angle": {
+          "type": "choice",
+          "choice": "trust",
+          "probabilities": {
+            "quality": 0.02,
+            "experience": 0.19,
+            "convenience": 0.01,
+            "community": 0.11,
+            "trust": 0.67,
+            "price": 0,
+            "exclusivity": 0,
+            "results": 0,
+            "speed": 0
+          },
+          "confidence": 0.62
+        },
+        "carousel3_background": {
+          "type": "choice",
+          "choice": "dark",
+          "probabilities": {
+            "light": 0.03,
+            "pattern": 0,
+            "dark": 0.94,
+            "gradient": 0.01,
+            "illustration": 0.01,
+            "solid": 0.01
+          },
+          "confidence": 0.93
+        },
+        "carousel3_item": {
+          "type": "choice",
+          "choice": "best_seller",
+          "probabilities": {
+            "new": 0.02,
+            "entry": 0.02,
+            "premium": 0.11,
+            "best_seller": 0.85
+          },
+          "confidence": 0.8
+        },
+        "carousel3_caption": {
+          "type": "choice",
+          "choice": "question",
+          "probabilities": {
+            "question": 0.52,
+            "short": 0.01,
+            "story": 0.43,
+            "educational": 0.01,
+            "list": 0.03,
+            "urgency": 0
+          },
+          "confidence": 0.42
+        },
+        "carousel3_cta": {
+          "type": "choice",
+          "choice": "whats",
+          "probabilities": {
+            "whats": 0.9,
+            "save": 0.07,
+            "comment": 0.01,
+            "schedule": 0,
+            "tag": 0.01,
+            "direct": 0,
+            "bio": 0.01
+          },
+          "confidence": 0.88
+        }
+      }
+    },
+    {
+      "label": "✉️ Marketing email",
+      "n_questions": 14,
+      "latency_ms": 2151,
+      "cost": 0.000094374,
+      "cached": false,
+      "types": {
+        "choice": 8,
+        "score": 0,
+        "noul": 6
+      },
+      "model": "typesafe/jev-1.13-20260917",
+      "state": {
+        "person_speech": "I have a handmade burger shop in Jakarta called Brasa Burger, the vibe is very rock and roll, with loud music and a lot of attitude. We deliver through WhatsApp and I want to show the menu with prices.",
+        "context": "Live voice transcript (may be incomplete and unscored) of a person describing their own business. Based on it we will create a website, visual identity, Instagram carousels, email marketing (template and signature) and display ads. If you change your mind or correct something in the middle of your speech, the last thing said wins."
+      },
+      "questions": {
+        "email_type": {
+          "type": "choice",
+          "instructions": "Which email marketing message should this business send first to its customer list?",
+          "criteria": {
+            "welcome": "Welcome to those who have just joined the list, with the first-purchase offer",
+            "newsletter": "Monthly newsletter with news, highlights, tips and behind the scenes",
+            "promotion": "Promotion email: the offer, the items and the deadline, urgently",
+            "launch": "Launch of a new product or service, first-hand",
+            "reengagement": "Reengagement: “we miss you”, for customers who have drifted away"
+          }
+        },
+        "email_subject": {
+          "type": "choice",
+          "instructions": "Which subject line makes the customer of this business open the email? Combine with the most appropriate email type.",
+          "criteria": {
+            "gift": "“{name}: Your welcome gift {e1:🎁}” — Welcome with gift, warm",
+            "first": "“Your first order comes with {short_offer}” — Direct offer for first purchase or visit",
+            "happy": "“It's good to have you around {e1:💛}” — Affectionate welcome, no offer",
+            "month": "“What happened in {month} here {e1:✨}” — Light and cheerful newsletter",
+            "behind_the_scenes": "“Behind the scenes, tips and news from {month}” — Full and informative newsletter",
+            "tip": "“{tip_title} (and more news)” — Newsletter led by useful content",
+            "today_only": "“Only today: {short_offer} {e1:⏰}” — Urgent one-day promotion",
+            "final_hours": "“Last hours to grab {short_offer}” — Strong urgency, end of promotion",
+            "item": "“{item0} for {price0}, just this week.” — Promotion of an item with price",
+            "arrived": "“Just arrived: {item3} {e1:🚀}” — Direct and excited launch",
+            "first_hand": "“First look: {item3}” — Exclusive launch for the list",
+            "miss_you": "“We miss you {e1:🥺}” — Gentle reengagement",
+            "come_back": "“You've got {short_offer} waiting.” — Reengagement with offer"
+          }
+        },
+        "email_header": {
+          "type": "choice",
+          "instructions": "Which email header matches the brand of this business?",
+          "criteria": {
+            "band": "Name centered on a band in the brand color: strong and recognizable",
+            "menu": "Logo on the left and links on the right, like a site: organized, retail",
+            "centered": "Large centered logo on a light background: elegant, editorial",
+            "thin_bar": "Fine and discreet bar with symbol and name: minimalist, personal"
+          }
+        },
+        "email_hero": {
+          "type": "choice",
+          "instructions": "Which highlight block (top) should the email of this business have?",
+          "criteria": {
+            "illustration": "Large product illustration with title and button: warm display",
+            "typographic": "Typography only: a huge title, a phrase and the button: modern and direct",
+            "coupon": "Cut-out coupon with the code and the featured offer: promotion",
+            "product": "A product in a card, with description and price: launch or display",
+            "letter": "Short letter signed by a team member: close and human"
+          }
+        },
+        "email_cta": {
+          "type": "choice",
+          "instructions": "Which main button should the email of this business have?",
+          "criteria": {
+            "order": "“Place my order” — Place an order or make a purchase",
+            "schedule": "“Book my appointment” — Book, consult, class or visit",
+            "discount": "“I want my discount” — Claim the offer or coupon",
+            "catalog": "“See {items_lower}” — See menu, catalog or services",
+            "talk": "“Talk to the team” — Talk to the team, ask questions or request a quote",
+            "discover": "“See what's new” — Discover the news or launch"
+          }
+        },
+        "email_block_products": {
+          "type": "noul",
+          "instructions": "Should the marketing email include a grid with products or services and prices?"
+        },
+        "email_block_testimonial": {
+          "type": "noul",
+          "instructions": "Should the marketing email include a customer testimonial with stars?"
+        },
+        "email_block_steps": {
+          "type": "noul",
+          "instructions": "Should the marketing email include a track with the 3 steps of how to buy, order or book?"
+        },
+        "email_block_tip": {
+          "type": "noul",
+          "instructions": "Should the marketing email include a content block with a useful tip?"
+        },
+        "email_block_numbers": {
+          "type": "noul",
+          "instructions": "Should the marketing email include a track with proof numbers (customers, rating, speed)?"
+        },
+        "email_block_deadline": {
+          "type": "noul",
+          "instructions": "Should the marketing email include an offer deadline warning with a countdown?"
+        },
+        "signature_layout": {
+          "type": "choice",
+          "instructions": "Which email signature layout (for the personal emails of the owner and the team) matches the brand of this business?",
+          "criteria": {
+            "classic": "Classic: symbol on the left, vertical rule and details on the right: professional, versatile",
+            "stacked": "Stacked: photo on top, name and contacts below, centered: highlighted brand",
+            "banner": "Details on the left and a promotional banner below: retail, promotions, events",
+            "minimal": "Minimalist: text only, name in the brand color and contacts on one line: discreet, premium",
+            "card": "Card with a soft background, border and monogram: welcoming, creative"
+          }
+        },
+        "signature_banner": {
+          "type": "choice",
+          "instructions": "What should the little email signature banner of this business show?",
+          "criteria": {
+            "offer": "Signature banner with the welcome offer",
+            "slogan": "Signature banner with the brand slogan",
+            "rating": "Signature banner with the rating and number of customers (social proof)",
+            "booking": "Signature banner with an invitation to book or request",
+            "none": "Signature banner with no banner: just the details"
+          }
+        },
+        "signature_signer": {
+          "type": "choice",
+          "instructions": "Who signs the personal emails of this business?",
+          "criteria": {
+            "leader": "Who leads the business: owner, founder, technical manager or chef",
+            "front_desk": "The customer service or sales person, who talks to customers",
+            "team": "The team as a whole, without a person's name"
+          }
+        }
+      },
+      "answers": {
+        "email_type": {
+          "type": "choice",
+          "choice": "welcome",
+          "probabilities": {
+            "reengagement": 0,
+            "welcome": 0.86,
+            "newsletter": 0.04,
+            "promotion": 0.07,
+            "launch": 0.03
+          },
+          "confidence": 0.81
+        },
+        "email_subject": {
+          "type": "choice",
+          "choice": "first",
+          "probabilities": {
+            "tip": 0.01,
+            "happy": 0,
+            "come_back": 0,
+            "arrived": 0.16,
+            "behind_the_scenes": 0.02,
+            "final_hours": 0,
+            "first": 0.45,
+            "today_only": 0.03,
+            "miss_you": 0,
+            "month": 0.01,
+            "first_hand": 0.02,
+            "gift": 0.05,
+            "item": 0.25
+          },
+          "confidence": 0.39
+        },
+        "email_header": {
+          "type": "choice",
+          "choice": "band",
+          "probabilities": {
+            "thin_bar": 0.01,
+            "menu": 0.03,
+            "centered": 0,
+            "band": 0.96
+          },
+          "confidence": 0.95
+        },
+        "email_hero": {
+          "type": "choice",
+          "choice": "illustration",
+          "probabilities": {
+            "coupon": 0.01,
+            "typographic": 0.33,
+            "letter": 0.02,
+            "product": 0.12,
+            "illustration": 0.52
+          },
+          "confidence": 0.39
+        },
+        "email_cta": {
+          "type": "choice",
+          "choice": "order",
+          "probabilities": {
+            "catalog": 0.31,
+            "discover": 0,
+            "discount": 0,
+            "order": 0.59,
+            "schedule": 0,
+            "talk": 0.1
+          },
+          "confidence": 0.5
+        },
+        "email_block_products": {
+          "type": "noul",
+          "noul": 0.77
+        },
+        "email_block_testimonial": {
+          "type": "noul",
+          "noul": 0.42
+        },
+        "email_block_steps": {
+          "type": "noul",
+          "noul": 0.65
+        },
+        "email_block_tip": {
+          "type": "noul",
+          "noul": 0.49
+        },
+        "email_block_numbers": {
+          "type": "noul",
+          "noul": 0.55
+        },
+        "email_block_deadline": {
+          "type": "noul",
+          "noul": 0.38
+        },
+        "signature_layout": {
+          "type": "choice",
+          "choice": "stacked",
+          "probabilities": {
+            "banner": 0.35,
+            "minimal": 0.01,
+            "card": 0.04,
+            "stacked": 0.52,
+            "classic": 0.08
+          },
+          "confidence": 0.39
+        },
+        "signature_banner": {
+          "type": "choice",
+          "choice": "booking",
+          "probabilities": {
+            "rating": 0,
+            "booking": 0.65,
+            "slogan": 0.13,
+            "offer": 0.05,
+            "none": 0.17
+          },
+          "confidence": 0.57
+        },
+        "signature_signer": {
+          "type": "choice",
+          "choice": "leader",
+          "probabilities": {
+            "team": 0.03,
+            "leader": 0.96,
+            "front_desk": 0.01
+          },
+          "confidence": 0.95
+        }
+      }
+    },
+    {
+      "label": "📣 Ads",
+      "n_questions": 7,
+      "latency_ms": 2146,
+      "cost": 0.000077658,
+      "cached": false,
+      "types": {
+        "choice": 7,
+        "score": 0,
+        "noul": 0
+      },
+      "model": "typesafe/jev-1.13-20260917",
+      "state": {
+        "person_speech": "I have a handmade burger shop in Jakarta called Brasa Burger, the vibe is very rock and roll, with loud music and a lot of attitude. We deliver through WhatsApp and I want to show the menu with prices.",
+        "context": "Live voice transcript (may be incomplete and unscored) of a person describing their own business. Based on it we will create a website, visual identity, Instagram carousels, email marketing (template and signature) and display ads. If you change your mind or correct something in the middle of your speech, the last thing said wins."
+      },
+      "questions": {
+        "ad_concept": {
+          "type": "choice",
+          "instructions": "Which display ad concept (banner on websites) works best for this business right now?",
+          "criteria": {
+            "offer": "First-purchase offer or discount",
+            "product": "A featured product or service, with price",
+            "brand": "Brand reminder: slogan and personality",
+            "social_proof": "Social proof: rating, customers served, testimonial",
+            "urgency": "Urgency: last spots, today only, last hours",
+            "local": "Local business: near you, in your city",
+            "new": "Launch or new arrival"
+          }
+        },
+        "ad_title": {
+          "type": "choice",
+          "instructions": "Which advertising title grabs the attention of the audience of this business? Combine with the most appropriate concept.",
+          "criteria": {
+            "offer_1": "“First time: {short_offer}” — Clear first purchase or visit offer",
+            "offer_2": "“Get {short_offer} today” — Lightly urgent offer",
+            "product_1": "“{item0} for {price0}” — Product and price, direct",
+            "product_2": "“Craving {product}?” — Desire and impulse",
+            "product_3": "“{Angle}.” — The selling point in one sentence",
+            "brand_1": "“{slogan}” — The brand slogan",
+            "brand_2": "“Come for the {product}. Stay for the experience.” — Provocative contrast",
+            "proof_1": "“{num_sales} {num_reviews}” — Milestone number as evidence",
+            "proof_2": "“You know you want to come back.” — Short social proof",
+            "urgency_1": "“Last spots of the week” — Limited openings or slots",
+            "urgency_2": "“Only today: {short_offer}” — One-day urgency",
+            "local_1": "“{Category} close to you{in_city}” — Nearby, neighborhood business",
+            "new_1": "“New: {item3}” — Announces a launch"
+          }
+        },
+        "ad_style": {
+          "type": "choice",
+          "instructions": "What visual style should the banners of this business have?",
+          "criteria": {
+            "product": "Large product illustration with shadow and price tag: retail, food",
+            "typographic": "Only giant typography and color: modern, bold, services",
+            "split": "Half color with text, half illustration: balanced, professional",
+            "coupon": "Cut-out coupon with code and offer: promotion",
+            "premium": "Deep background, soft glow and fine details: premium, nightlife, luxury",
+            "testimonial": "Testimonial card with stars and rating: trust"
+          }
+        },
+        "ad_cta": {
+          "type": "choice",
+          "instructions": "Which button (call to action) should the banners of this business have?",
+          "criteria": {
+            "order": "“Order now” — Order now (delivery, purchase)",
+            "schedule": "“Book now” — Book an appointment or visit",
+            "buy": "“Buy now” — Buy online",
+            "discount": "“I want the discount” — Claim the offer",
+            "learn": "“Learn more” — Learn about the brand or service",
+            "talk": "“Talk to us” — Talk, ask for a quote",
+            "see": "“See {items_lower}” — See menu, catalog or services"
+          }
+        },
+        "ad_seal": {
+          "type": "choice",
+          "instructions": "What stamp should the banners of this business have?",
+          "criteria": {
+            "free_delivery": "Free delivery stamp",
+            "rating": "Seal with the average customer rating",
+            "new": "New arrival seal",
+            "today": "“Today only” urgency stamp",
+            "guarantee": "Guarantee or satisfaction stamp",
+            "none": "No stamps"
+          }
+        },
+        "ad_background": {
+          "type": "choice",
+          "instructions": "What background color scheme should the banners of this business have?",
+          "criteria": {
+            "solid": "Solid brand color, strong and direct",
+            "gradient": "Gradient between the brand colors, vibrant",
+            "dark": "Dark and dramatic background, color highlights",
+            "light": "Light paper background, editorial and clean",
+            "pattern": "Repeated pattern with the brand icon, fun",
+            "illustration": "Large product illustration filling the post"
+          }
+        },
+        "ad_animation": {
+          "type": "choice",
+          "instructions": "What animation should the banners of this business have?",
+          "criteria": {
+            "sequence": "Three frames in sequence: hook, product or offer, call to action",
+            "reveal": "The title reveals itself word by word and the product enters the scene",
+            "pulse": "Static piece with the button pulsing to invite the click",
+            "static": "Static piece, no animation: sober"
+          }
+        }
+      },
+      "answers": {
+        "ad_concept": {
+          "type": "choice",
+          "choice": "product",
+          "probabilities": {
+            "brand": 0.03,
+            "offer": 0.04,
+            "social_proof": 0,
+            "urgency": 0,
+            "product": 0.5700000000000001,
+            "local": 0.36,
+            "new": 0
+          },
+          "confidence": 0.49
+        },
+        "ad_title": {
+          "type": "choice",
+          "choice": "brand_2",
+          "probabilities": {
+            "product_1": 0.17,
+            "urgency_1": 0,
+            "brand_1": 0.01,
+            "product_3": 0.06,
+            "offer_2": 0.01,
+            "brand_2": 0.66,
+            "urgency_2": 0,
+            "product_2": 0.04,
+            "new_1": 0,
+            "proof_1": 0,
+            "local_1": 0.04,
+            "proof_2": 0,
+            "offer_1": 0.01
+          },
+          "confidence": 0.63
+        },
+        "ad_style": {
+          "type": "choice",
+          "choice": "product",
+          "probabilities": {
+            "split": 0.02,
+            "testimonial": 0,
+            "product": 0.67,
+            "coupon": 0,
+            "typographic": 0.2,
+            "premium": 0.11
+          },
+          "confidence": 0.62
+        },
+        "ad_cta": {
+          "type": "choice",
+          "choice": "order",
+          "probabilities": {
+            "schedule": 0,
+            "discount": 0,
+            "see": 0.22,
+            "buy": 0,
+            "talk": 0.04,
+            "learn": 0,
+            "order": 0.74
+          },
+          "confidence": 0.69
+        },
+        "ad_seal": {
+          "type": "choice",
+          "choice": "none",
+          "probabilities": {
+            "free_delivery": 0.22,
+            "none": 0.73,
+            "new": 0.01,
+            "today": 0.01,
+            "guarantee": 0.01,
+            "rating": 0.02
+          },
+          "confidence": 0.68
+        },
+        "ad_background": {
+          "type": "choice",
+          "choice": "dark",
+          "probabilities": {
+            "pattern": 0,
+            "gradient": 0,
+            "dark": 1,
+            "illustration": 0,
+            "light": 0,
+            "solid": 0
+          },
+          "confidence": 1
+        },
+        "ad_animation": {
+          "type": "choice",
+          "choice": "sequence",
+          "probabilities": {
+            "sequence": 0.64,
+            "pulse": 0.22,
+            "reveal": 0.13,
+            "static": 0.01
+          },
+          "confidence": 0.52
+        }
+      }
+    }
+  ]
+}

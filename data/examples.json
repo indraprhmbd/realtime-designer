@@ -1,0 +1,49 @@
+[
+ {
+  "id": "burger",
+  "label": "🍔 Rock ’n’ roll burger shop",
+  "text": "I run a smash burger shop called Brasa Burger in Jakarta. Think loud rock ’n’ roll, a hot grill, and a lot of attitude. We take delivery orders on WhatsApp, and I want people to see the menu and prices."
+ },
+ {
+  "id": "change_mind",
+  "label": "🔄 I changed my mind",
+  "text": "I run a smash burger shop in Jakarta. It’s got a loud rock ’n’ roll vibe, we do delivery, and I want to show the menu. Actually, let’s make it more sophisticated, for couples. Think date night and a special dinner for two."
+ },
+ {
+  "id": "commands",
+  "label": "🎯 Voice tweaks",
+  "text": "I run a smash burger shop called Brasa Burger in Jakarta. It’s loud and rock ’n’ roll, and we take delivery orders on WhatsApp. Now change the logo to a minimalist wordmark with just the name in big type. Keep the current logo locked exactly as it is. Change the palette to something darker and more elegant. Actually, undo the color change and bring back the previous palette."
+ },
+ {
+  "id": "clinic",
+  "label": "💆 Premium skin clinic",
+  "text": "I’m a dermatologist, and I run a premium skin clinic in Singapore called Aurora Skin. We offer facial treatments, collagen stimulators, and deep-cleansing facials. I want the site to feel calm and refined and help people book a consultation."
+ },
+ {
+  "id": "pet",
+  "label": "🐶 Neighborhood pet shop",
+  "text": "I run a neighborhood pet shop in Bandung. We groom dogs, sell pet food and accessories, and know every pet by name. I want owners to book their grooming on WhatsApp."
+ },
+ {
+  "id": "b2b",
+  "label": "📊 B2B consulting",
+  "text": "I’m a consultant. I help small and midsize businesses streamline how they work and grow sales. We do a business review, train team leads, and check in monthly. I want interested business owners to book an introductory call."
+ },
+ {
+  "id": "english",
+  "label": "🧒 English for kids",
+  "text": "I run an English school in Yogyakarta for kids ages four to ten. We use songs, games, and lots of play. The name is Little Explorers, and I want parents to book a free trial class."
+ },
+ {
+  "id": "pizza_a",
+  "label": "🍕 Pizza shop · Take 1",
+  "pair": "pizza_b",
+  "text": "I run a wood-fired pizza shop, and I’d like to get more delivery orders."
+ },
+ {
+  "id": "pizza_b",
+  "label": "🍕 Pizza shop · Take 2",
+  "pair": "pizza_a",
+  "text": "We bake pizzas in a wood-fired oven, and I want more people ordering them to their door."
+ }
+]

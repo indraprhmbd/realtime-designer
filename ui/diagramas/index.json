@@ -1,0 +1,36 @@
+{
+  "estudio": {
+    "titulo": "Realtime Designer",
+    "emoji": "🎙️",
+    "link": "/",
+    "legenda": "89 decisions in 6 parallel pause calls + command router · ~US$ 0.001 per update · saved versions",
+    "jev": "Every creative choice is Jev's, with the speech as its state: the logo style, the style and formats of the 3 carousels, the email type and blocks, the signature layout and the banner concept. Once something exists, Jev also decides whether each sentence DESCRIBES the business or ASKS to change one piece (\"make the logo look like a stamp\"): then it picks again only for that piece, with \"keep\" as an option in every decision, and the result is locked. Every state becomes a version you can go back to.",
+    "chamadas": "6 calls + router · 89 questions",
+    "decide": "segment · palette · fonts · logo (10) · carousels: style · format · cover · e-mail: type · subject · blocks · signature · banners: concept · style · router: description or command?",
+    "w": 1184,
+    "h": 344,
+    "jev_box": [
+      617.3,
+      44.0,
+      262,
+      186
+    ],
+    "exemplo": {
+      "w": 1440,
+      "h": 695,
+      "resumo": "Entrance: The speech of the person. I have a handmade burger in Jakarta called Brasa Burger, the climate is very rock and roll, with high music and a lot of attitude. We deliver by WhatsApp and I want to show the menu with the prices. · What is this? Hamburger shop or cafeteria (100%) · What style for the carousels? Impact poster (97%) · What e-mail send first? Welcome (86%) · What concept for the banners? Featured product (57%) · Output: Hamburgery or diner + delivery → site with the right sections and button; Carsels in impact poster style (97%): 3 cars, 6 blades each; Welcome e-mail with signature; banners “distinguishing product” in the 6 sizes",
+      "capturado": "2026-09-24 04:50",
+      "jev_box": [
+        448,
+        84,
+        504,
+        585.0
+      ],
+      "tipos": {
+        "choice": 59,
+        "score": 4,
+        "noul": 26
+      }
+    }
+  }
+}

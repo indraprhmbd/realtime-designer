@@ -1,0 +1,15 @@
+# Deploy, then open http://YOUR_VPS_IP:4330 and paste your Jev key when the app asks.
+#    The microphone needs HTTPS (or localhost). Typing works on plain http.
+services:
+  realtime-designer:
+    build: .
+    environment:
+      DAILY_USD: "2"
+      # APP_PASSWORD: "choose-a-password"
+    ports:
+      - "4330:4330"
+    volumes:
+      - realtime-designer-data:/data
+    restart: unless-stopped
+volumes:
+  realtime-designer-data:

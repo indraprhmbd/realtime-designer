@@ -1,0 +1,6 @@
+.git
+.secrets
+data-runtime
+node_modules
+._*
+.DS_Store

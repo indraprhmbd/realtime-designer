@@ -1,0 +1,121 @@
+// Sample for fried chicken and rice-bowl businesses. Same shape as the other samples: the code reads these texts
+// AFTER Jev picks the segment. Jev never sees them.
+// The base is a generic chicken place with a placeholder name. The Dallas Chicken details (dallaschicken.id,
+// est. 1998) only switch in once the spoken name is "Dallas Chicken" (see `reveal`), so the brand appears on camera
+// at the moment it is said, not before.
+// Extra fields only this sample uses: currency (price display), year (fixed founding year), phone / address / website
+// (contact), reveal (details that replace the base when the name matches), hiddenIcons (logo icons held back until
+// the reveal).
+export default {
+  fried_chicken: {
+    label: 'Fried chicken and rice bowls',
+    g: 'm',
+    cat: 'fried chicken and rice bowls',
+    desc: 'Crispy fried chicken and warm rice, made fresh every day',
+    product: 'chicken',
+    names: ['Crispy Corner', 'Golden Crunch', 'Ayam Juara'],
+    audience: 'customers',
+    itemsTitle: 'Menu',
+    unit: '',
+    currency: 'idr',
+    phone: '0812 0000 0000',
+    address: 'Jl. Raya Utama No. 1',
+    items: [
+      ['Chicken Rice Bowl', 'Crispy chicken over warm rice with your choice of sambal', 35000],
+      ['Family Bucket', 'Eight pieces of fried chicken with rice for four', 145000],
+      ['Ayam Geprek', 'Smashed crispy chicken with fresh red chilli sambal', 25000],
+      ['Chicken Katsu Curry', 'New: crispy katsu with Japanese curry and rice', 42000],
+    ],
+    ang: {
+      quality: 'chicken fried fresh to order',
+      speed: 'hot and ready in 10 minutes',
+      price: 'a full meal from Rp25K',
+      experience: 'crunchy, juicy and properly seasoned',
+      exclusivity: 'our own spice mix, made in-house',
+      convenience: 'order on WhatsApp in two taps',
+      trust: 'rated 4.7 by our regulars',
+      results: 'the meal you crave again the next day',
+      community: 'the neighbourhood’s favourite lunch spot',
+    },
+    testimonials: [
+      ['Crunchy outside, juicy inside, and the sambal has a real kick.', 'Dewi K.'],
+      ['Fast, hot and generous. My go-to lunch on busy days.', 'Arif M.'],
+      ['The family bucket saved our movie night.', 'Lina S.'],
+    ],
+    faq: [
+      ['Do you deliver?', 'Yes. Order on GrabFood or GoFood, or chat us on WhatsApp for pickup.'],
+      ['How spicy is spicy?', 'You choose the level, from mild to fire.'],
+      ['Can I order for a group?', 'Our family bucket feeds four. Message us for bigger orders.'],
+    ],
+    steps: [
+      ['Pick your chicken', 'Rice bowl, geprek, katsu or a bucket to share.'],
+      ['Choose your sambal', 'Mild, medium or fire.'],
+      ['We fry it fresh', 'Hot, crunchy and ready in about 10 minutes.'],
+    ],
+    stats: [['10 min', 'to your table'], ['3', 'spice levels'], ['4.7 ★', 'average rating']],
+    about: 'We started as a small family kitchen in 2015 with one goal: fried chicken that stays crunchy to the last bite. Today we serve rice bowls, geprek and buckets to the whole neighbourhood.',
+    team: [['Budi Santoso', 'Owner'], ['Sari Wulandari', 'Orders and WhatsApp'], ['Andi Pratama', 'Head cook']],
+    beforeAfter: ['Crunchy chicken, ready fast', 'Fried fresh every day'],
+    tip: ['How to keep fried chicken crunchy', 'Leave the box lid slightly open on the way home so the steam escapes. Soggy skin comes from trapped steam, not the oil.'],
+    behindTheScenes: '10 a.m.: the chicken is marinated, the sambal is ground fresh and the fryer is heating up for the lunch rush.',
+    offer: 'Free iced tea with your first order',
+    hours: 'Open daily · 10:00–22:00',
+    hiddenIcons: ['fried_chicken', 'rooster'],
+    hold: { palette: ['dallas'], font_pair: ['streetfood'], title: ['chicken'], slogan: ['chicken'] },
+
+    reveal: {
+      name: /^dallas chicken$/i,
+      data: {
+        cat: 'crispy chicken rice bowls',
+        desc: 'Crispy chicken, warm rice and bold sauces made for serious comfort',
+        product: 'bowl',
+        year: 1998,
+        phone: '0818 828 822',
+        address: 'Ruko Pisa Grande Blok L19, Gading Serpong',
+        website: 'dallaschicken.id',
+        items: [
+          ['Sambal Matah Bowl', 'Crispy chicken fillet over warm rice with fresh sambal matah', 54000],
+          ['Half Roasted Chicken', 'Half a roasted chicken with warm rice and a topping of your choice', 99000],
+          ['Original Rice Bowl', 'Warm rice and our crispy chicken fillet. No sauce, all crunch', 50000],
+          ['Quarter Roasted Chicken', 'New: slow-roasted quarter chicken with warm rice and a topping', 59000],
+        ],
+        ang: {
+          quality: 'chicken fried fresh to order, never left under a lamp',
+          speed: 'from the fryer to your bowl in under 10 minutes',
+          price: 'a full rice bowl from Rp50K',
+          experience: '18 bold flavours, from sambal matah to salted egg',
+          exclusivity: 'family recipes we have cooked since 1998',
+          convenience: 'order on WhatsApp or GrabFood in two taps',
+          trust: '4.8 stars on GrabFood',
+          results: 'the bowl you crave again the very next day',
+          community: 'the campus favourite at UPH, UBM and UNTAR',
+        },
+        testimonials: [
+          ['Sambal matah with that crispy fillet is unreal. I order it three times a week between classes.', 'Nadia P.'],
+          ['Huge portions, and the chicken is still crunchy when GrabFood drops it at my door.', 'Bryan S.'],
+          ['The salted egg bowl is the best in Gading Serpong. My whole family is hooked.', 'Rina A.'],
+        ],
+        faq: [
+          ['Do you deliver?', 'Yes. Order on GrabFood or GoFood, or chat us on WhatsApp for pickup.'],
+          ['How spicy is spicy?', 'You choose. Geprek Cabe Merah brings the heat, Cheese Sauce keeps it mild.'],
+          ['Can I order for a group?', 'Get a bundle: Paket BerDUA, BerTIGA or BerLIMA, from Rp99K.'],
+        ],
+        steps: [
+          ['Pick your flavour', '18 sauces, from Indonesian sambals to creamy international favourites.'],
+          ['Choose your size', 'Regular or large, then add an egg, extra rice or crispy chicken skin.'],
+          ['Leave the chicken to us', 'Fried fresh, packed hot, ready for pickup or delivery.'],
+        ],
+        stats: [['18', 'bold flavours'], ['4', 'stores and counting'], ['4.8 ★', 'GrabFood rating']],
+        about: 'Dallas Chicken started as a family food business in 1998. What began with satisfying chicken grew into a rice-bowl brand built on bold flavours, generous portions and food people come back for. Today we serve Indonesian sambals next to creamy, international favourites, right here in Gading Serpong.',
+        team: [['Garry Audie', 'Owner'], ['Dallas Crew', 'Orders and WhatsApp'], ['The Fry Team', 'Kitchen']],
+        beforeAfter: ['We do chicken right', '18 bold flavours, one crispy bowl'],
+        tip: ['How to eat a geprek bowl', 'Smash the sambal into the crispy chicken first, then mix it through the rice. Every bite gets crunch and heat.'],
+        behindTheScenes: '10 a.m.: the sambal matah is chopped fresh, the chicken is marinated and the fryer is heating up for the lunch rush.',
+        offer: 'Free crispy chicken skin with your first bowl',
+        hours: 'Open daily · 11:00–21:00',
+        hiddenIcons: [],
+        hold: {},
+      },
+    },
+  },
+};
